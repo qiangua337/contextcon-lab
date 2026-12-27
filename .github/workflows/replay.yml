@@ -1,0 +1,19 @@
+name: Reproduce Meko handoffs
+on:
+  push:
+    paths: [ '.github/workflows/replay.yml', 'shared/probe.cjs', 'shared/linux.sh' ]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: bash shared/linux.sh node shared/probe.cjs
