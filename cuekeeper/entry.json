@@ -1,0 +1,6 @@
+{
+  "title":"CueKeeper",
+  "theme":"02",
+  "tagline":"Replay caption trouble on a practice stage, then decide which operator fixes can travel safely to the next show.",
+  "description":"A caption desk compares synthetic show reports against reviewed operator fixes. Matching symptoms alone cannot clear a case. Change the cue offset or output state, preview the result, and inspect why an escalation stays open. A separate replay measures first and repeat adapter work on 32 authored tickets."
+}
