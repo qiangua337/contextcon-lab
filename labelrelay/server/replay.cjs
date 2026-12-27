@@ -104,7 +104,7 @@ function summary(rows) {
 
 async function runReplay({client=createMekoClient(), datapackId=process.env.MEKO_DATAPACK_ID,
   runId=process.env.MEKO_RUN_ID||randomUUID(), tickets=require('../data/tickets.json'),
-  model, onRow, limit=5}={}) {
+  model, onRow, limit=12}={}) {
   requireId(datapackId,'MEKO_DATAPACK_ID')
   requireId(runId,'run ID')
   if(!Number.isInteger(limit)||limit<1||limit>20) throw Error('Choose a search limit from 1 to 20')
@@ -159,7 +159,14 @@ async function runReplay({client=createMekoClient(), datapackId=process.env.MEKO
       approved.set(memoryId,{text,source})
       Object.assign(trace.at(-1),{memoryId,sourceId:id})
     } else {
-      for(const hit of hits) {
+      // Bilingual cue ranking is constrained to this Meko response.
+      const rankStart=performance.now()
+      const evidence=hits.map(hit=>approved.get(hit.memoryId).source)
+      const order=policy.rank(input,evidence)
+      const indexes=new Map(order.map((o,i)=>[o.id,i]))
+      const shortlist=hits.slice().sort((a,b)=>(indexes.get(a.sourceId)??999)-(indexes.get(b.sourceId)??999))
+      trace.push({tool:'rerank_retrieved',ms:ms(rankStart),ids:shortlist.map(h=>h.sourceId)})
+      for(const hit of shortlist) {
         const prior=approved.get(hit.memoryId).source
         const from=performance.now()
         const gate=policy.check(input,prior)
