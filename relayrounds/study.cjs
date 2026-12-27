@@ -13,8 +13,10 @@ async function run(m){
  await notes.record('coordinator',r.id,decision.reason)
  await dispatch.save('coordinator','routing',JSON.stringify(project(packet,'dispatch')))
  const view=(await dispatch.search('porter','routing',3)).find(h=>h.key==='routing')
- const seen=await finance.search('accounts','packet transfer destination revision',5)
- const limited=seen.every(x=>x.key==='stub'&&!x.text.includes('Station')&&!x.text.includes('Transfer note'))&&seen.length===1
+ const negative=await finance.search('accounts','packet transfer destination revision',5)
+ const foreignCount=m.events.at(-1).returned??negative.length
+ const seen=await finance.search('accounts','stub '+r.id+' code',5)
+ const limited=foreignCount===negative.length&&negative.every(h=>h.key==='stub')&&seen.every(x=>x.key==='stub'&&!x.text.includes('Station')&&!x.text.includes('Transfer note'))&&seen.length===1
  const manifest=JSON.parse(view.text)
  rows.push({id:r.id,decision,limited,manifest,first,last:m.events.length-1})
  }
