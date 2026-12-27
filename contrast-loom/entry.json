@@ -1,0 +1,6 @@
+{
+  "title":"Contrast Loom",
+  "theme":"01",
+  "tagline":"Carry a design review from the CSS author to the React author before shipping a status component.",
+  "description":"An accessible storefront needs both readable text and an explicit state. Two deterministic coding agents query a shared design record while a reviewer independently tests six synthetic storefront states in light and dark colors. Change the palette in the browser, inspect the generated CSS and React component, or remove either decision to see which checks fail."
+}

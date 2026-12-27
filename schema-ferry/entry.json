@@ -1,0 +1,6 @@
+{
+ "title":"Schema Ferry",
+ "theme":"01",
+ "tagline":"Carry an API decision from the server author to a client generator, then test the wire format before merging.",
+ "description":"A deterministic coding workflow tests three v2 API changes against an older JavaScript consumer. The service author saves the signed-off wire contract, the client generator consults shared context, and a separate reviewer checks requests, response fields and pagination on synthetic payloads. Drop a memory or replay a stale decision to see when the release must stop."
+}

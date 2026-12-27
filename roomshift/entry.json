@@ -1,0 +1,6 @@
+{
+  "title": "RoomShift",
+  "theme": "07",
+  "tagline": "When a venue goes dark, which room still works?",
+  "description": "An accessible venue dispatcher traces 12 independent rebooking drills. Meko hands venue constraints to the scheduler. Inspect every rejected room, close a door and replay against the same timetable."
+}
