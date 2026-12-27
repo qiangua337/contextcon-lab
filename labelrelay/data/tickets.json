@@ -1,0 +1,577 @@
+[
+  {
+    "id": "TT-6138",
+    "family": "gap_profile",
+    "phase": "first",
+    "lang": "en",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "The feed button advances two shipping labels at a time.",
+    "facts": [
+      "The roll has plain backing and 3 mm gaps between labels.",
+      "The media profile reads Black mark.",
+      "There are no black registration bars on the reverse."
+    ],
+    "resolution": "For this 3 mm gap roll, select Gap in the media profile instead of Black mark. Save the profile and press Feed once. Expect one label to advance. If it skips again, leave the job on hold for support.",
+    "why": ""
+  },
+  {
+    "id": "TT-3046",
+    "family": "gap_profile",
+    "phase": "repeat",
+    "lang": "en",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "A tap on Feed wastes every second sticker.",
+    "facts": [
+      "Media setting: Black mark.",
+      "The liner is unmarked on the back.",
+      "Adjacent stickers have 3 mm of exposed liner between them."
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-9421",
+    "family": "gap_profile",
+    "phase": "repeat",
+    "lang": "zh",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "每点一次走纸就跳过一张，下一张也跟着出来了。",
+    "facts": [
+      "两张标签之间有 3 毫米间隔。",
+      "底纸背面没有黑色定位条。",
+      "纸张识别方式选了黑标。"
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-2570",
+    "family": "gap_profile",
+    "phase": "contrast",
+    "lang": "zh",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "按一下走纸就过两张，像是识别不到边界。",
+    "facts": [
+      "标签间隔为 3 毫米。",
+      "每张底纸背面都有黑色定位条。",
+      "当前使用黑标模式。"
+    ],
+    "resolution": "",
+    "why": "这卷纸确有黑标，当前模式可能正确。原案例只覆盖无黑标的间隙纸，请人工核对纸卷规格与定位方式。"
+  },
+  {
+    "id": "TT-8203",
+    "family": "page_scaling",
+    "phase": "first",
+    "lang": "zh",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "面单缩在纸中间，四周多出一大片空白。",
+    "facts": [
+      "文件页面与标签都是 100 × 150 毫米。",
+      "原始 PDF 的内容铺满页面。",
+      "打印预览显示自定义缩放 75%。"
+    ],
+    "resolution": "将打印缩放从 75% 改为“实际大小”或 100%，保留 100 × 150 毫米纸型。先看预览，再用无收件信息的测试页试打一张。若仍缩小，停止批量打印并转人工。",
+    "why": ""
+  },
+  {
+    "id": "TT-1937",
+    "family": "page_scaling",
+    "phase": "repeat",
+    "lang": "zh",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "原文件看着没问题，一打印整张图就小了一圈。",
+    "facts": [
+      "预览的缩放比例是 75%。",
+      "PDF 内容原本占满整页。",
+      "纸张和文件尺寸均为 100 × 150 毫米。"
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-5604",
+    "family": "page_scaling",
+    "phase": "repeat",
+    "lang": "en",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "The shipping slip is tiny in the middle of the sticker.",
+    "facts": [
+      "Both the PDF page and roll size are 100 by 150 mm.",
+      "The original artwork fills the PDF page.",
+      "The print dialog is set to 75 percent scale."
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-4792",
+    "family": "page_scaling",
+    "phase": "contrast",
+    "lang": "en",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "A white border surrounds the undersized address block.",
+    "facts": [
+      "The document and physical label both measure 100 by 150 mm.",
+      "The shipping content already occupies only the middle of the source PDF.",
+      "Print preview shows 75% scaling."
+    ],
+    "resolution": "",
+    "why": "The source already includes wide margins. Resetting print scale alone cannot establish the intended artwork size. Ask a human to review the source template before reproducing a shipment label."
+  },
+  {
+    "id": "TT-3682",
+    "family": "horizontal_offset",
+    "phase": "first",
+    "lang": "en",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "Every label starts too far to the right and clips the edge.",
+    "facts": [
+      "The right shift is constant at 4 mm across three test labels.",
+      "The printer profile shows a horizontal offset of +4 mm.",
+      "The source preview is centered with no clipping."
+    ],
+    "resolution": "For a fixed 4 mm shift with a centered preview, note the current +4 mm horizontal offset and change it to 0 mm in the printer profile. Test one dummy label. If the edge still clips, restore the prior value and request help.",
+    "why": ""
+  },
+  {
+    "id": "TT-7529",
+    "family": "horizontal_offset",
+    "phase": "repeat",
+    "lang": "en",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "The last character on the right gets cut off on every sticker.",
+    "facts": [
+      "The preview shows centered artwork and an intact right edge.",
+      "Horizontal alignment is set to +4 mm.",
+      "All three test prints moved right by the same 4 mm."
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-5163",
+    "family": "horizontal_offset",
+    "phase": "repeat",
+    "lang": "zh",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "地址最右边少了一个字，像是整行挪到右边了。",
+    "facts": [
+      "预览居中，原稿右边完整。",
+      "打印配置里的水平偏移是 +4 毫米。",
+      "连续三张测试纸均向右偏 4 毫米。"
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-6915",
+    "family": "horizontal_offset",
+    "phase": "contrast",
+    "lang": "en",
+    "model": "LR-T4",
+    "firmware": "2.4.1",
+    "symptom": "The right edge of each new label is worse than the last.",
+    "facts": [
+      "The preview is centered and complete.",
+      "The horizontal offset is +4 mm.",
+      "Three test labels shifted right by 1, 4 and 7 mm in sequence."
+    ],
+    "resolution": "",
+    "why": "The displacement changes on successive labels. A constant offset can only correct a fixed shift. Route this to support to investigate the drift."
+  },
+  {
+    "id": "TT-4489",
+    "family": "copy_count",
+    "phase": "first",
+    "lang": "zh",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "点了一次打印，同一张面单出来两份。",
+    "facts": [
+      "后台只有一个打印任务编号。",
+      "任务详情的份数是 2。",
+      "商家只需要一张，队列已空。"
+    ],
+    "resolution": "在打印窗口把份数改为 1，检查下次预览也显示 1 份。仅使用虚构测试面单验证一次。不要重发原任务，把多余的面单隔离，避免重复贴用。",
+    "why": ""
+  },
+  {
+    "id": "TT-9732",
+    "family": "copy_count",
+    "phase": "repeat",
+    "lang": "zh",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "只按了一次按钮，却拿到两张一模一样的标签。",
+    "facts": [
+      "队列已经清空，实际只需要一份。",
+      "打印记录只有一个任务号。",
+      "同一任务设置了两份。"
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-2847",
+    "family": "copy_count",
+    "phase": "repeat",
+    "lang": "en",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "One click produced a second copy of the same parcel label.",
+    "facts": [
+      "The queue has drained and only one label was wanted.",
+      "The history contains a single job ID.",
+      "That job lists two copies."
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-1368",
+    "family": "copy_count",
+    "phase": "contrast",
+    "lang": "en",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "The parcel sticker printed twice after one checkout action.",
+    "facts": [
+      "There are two distinct job IDs for this order.",
+      "Each job requested one copy.",
+      "The queue is empty and the shop needs just one label."
+    ],
+    "resolution": "",
+    "why": "Separate submissions already requested one copy each. A copy-count change cannot prevent a duplicate submission. Have support reconcile job history and isolate duplicate labels before any retry."
+  },
+  {
+    "id": "TT-7961",
+    "family": "bluetooth_owner",
+    "phase": "first",
+    "lang": "en",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "The mobile print app says the printer is busy, but nothing is printing.",
+    "facts": [
+      "Two store tablets use the same Bluetooth printer.",
+      "The first tablet still shows Connected; the second shows Busy.",
+      "Both tablets have empty queues and the first tablet is idle."
+    ],
+    "resolution": "With both queues empty, disconnect the idle first tablet using the print app’s Disconnect button. Then connect from the second tablet and check for Ready. If it stays busy, stop and ask support.",
+    "why": ""
+  },
+  {
+    "id": "TT-3574",
+    "family": "bluetooth_owner",
+    "phase": "repeat",
+    "lang": "en",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "Our other tablet cannot connect to the little printer.",
+    "facts": [
+      "This is a Bluetooth setup shared by two tablets.",
+      "Neither tablet has a waiting job and the older tablet is idle.",
+      "The older device says Connected. The other device says Busy."
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-6012",
+    "family": "bluetooth_owner",
+    "phase": "repeat",
+    "lang": "zh",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "第二台平板连不上，老提示打印机正忙。",
+    "facts": [
+      "店里两台平板共用同一台蓝牙打印机。",
+      "第一台显示已连接，第二台显示忙碌。",
+      "第一台处于空闲状态，两边队列都是空的。"
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-8246",
+    "family": "bluetooth_owner",
+    "phase": "contrast",
+    "lang": "zh",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "换到另一台平板时提示忙碌，机器没出纸。",
+    "facts": [
+      "两台平板共用同一台蓝牙设备。",
+      "第一台显示已连接，第二台显示忙碌。",
+      "第一台仍有一个正在传输的任务，第二台队列为空。"
+    ],
+    "resolution": "",
+    "why": "第一台仍在传输任务，不能按空闲设备处理。转人工确认任务是否完成，避免中断或重复出单。"
+  },
+  {
+    "id": "TT-3059",
+    "family": "draft_density",
+    "phase": "first",
+    "lang": "zh",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "小票上的二维码发灰，旁边的字也很浅。",
+    "facts": [
+      "应用里的打印质量选了省墨草稿。",
+      "本机测试图上的黑块均匀清晰。",
+      "源文件里的文字与二维码均为纯黑色。"
+    ],
+    "resolution": "将应用的打印质量从“省墨草稿”改为“标准”，用无订单信息的测试二维码试打一张。若文字或二维码仍然发灰，请转人工核对。",
+    "why": ""
+  },
+  {
+    "id": "TT-9516",
+    "family": "draft_density",
+    "phase": "repeat",
+    "lang": "zh",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "标签上的码淡得很，字迹也跟着发灰。",
+    "facts": [
+      "原稿中的码和文字都是黑色。",
+      "机器自带测试页的黑色块深浅一致且清楚。",
+      "应用当前为省墨草稿质量。"
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-7134",
+    "family": "draft_density",
+    "phase": "repeat",
+    "lang": "en",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "The QR code and the caption look washed out.",
+    "facts": [
+      "The app selected Economy Draft quality.",
+      "The built-in test pattern has a crisp, solid black patch.",
+      "The source QR code and text are both solid black."
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-2651",
+    "family": "draft_density",
+    "phase": "contrast",
+    "lang": "en",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "The entire printed QR code is pale, just like the text.",
+    "facts": [
+      "The artwork is solid black in the source.",
+      "The app uses Economy Draft quality.",
+      "The printer’s own test patch is also pale and streaky."
+    ],
+    "resolution": "",
+    "why": "The built-in test is also defective, outside the app’s rendering path. Route to hardware support rather than assuming a quality preset explains both results."
+  },
+  {
+    "id": "TT-5801",
+    "family": "glyph_rendering",
+    "phase": "first",
+    "lang": "en",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "Chinese characters turn into boxes while Latin letters print correctly.",
+    "facts": [
+      "All Chinese characters appear correctly in the source preview.",
+      "The app uses Device font mode.",
+      "Image mode is available in the current label app."
+    ],
+    "resolution": "Select Image mode for this template so the app renders the Chinese characters. Preview a dummy label containing both scripts and print one test. If squares remain, send the template settings to support.",
+    "why": ""
+  },
+  {
+    "id": "TT-4206",
+    "family": "glyph_rendering",
+    "phase": "repeat",
+    "lang": "en",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "English text is fine but Mandarin address lines appear as squares.",
+    "facts": [
+      "The template uses Device font and offers an Image mode option.",
+      "The original preview shows every Chinese glyph correctly."
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-8374",
+    "family": "glyph_rendering",
+    "phase": "repeat",
+    "lang": "zh",
+    "model": "LR-M2",
+    "firmware": "1.8.3",
+    "symptom": "地址中文变成方框，英文和数字都是正常的。",
+    "facts": [
+      "原始预览里中文完整。",
+      "模板正在用设备字体模式。",
+      "当前应用能切换到图像模式。"
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-2910",
+    "family": "glyph_rendering",
+    "phase": "contrast",
+    "lang": "zh",
+    "model": "LR-M2",
+    "firmware": "1.7.5",
+    "symptom": "英文打印正常，中文却一排方块。",
+    "facts": [
+      "源文件预览中文字符正常。",
+      "当前模板使用设备字体。",
+      "应用可以选择图像模式。"
+    ],
+    "resolution": "",
+    "why": "固件为 1.7.5，超出本组已核准的 1.8.3 范围。请人工核对该旧固件与图像模式的兼容性。"
+  },
+  {
+    "id": "TT-1476",
+    "family": "paused_queue",
+    "phase": "first",
+    "lang": "zh",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "无线打印机显示在线，点打印后一直不动。",
+    "facts": [
+      "管理页显示打印机在线且就绪。",
+      "系统队列处于暂停状态。",
+      "队列里只有一张无效的演示测试页，没有真实订单。"
+    ],
+    "resolution": "确认只有一张演示测试页后，在系统打印队列中选择“恢复打印”，不要再次提交。观察这张测试页是否出纸。若队列仍停住，交人工检查。",
+    "why": ""
+  },
+  {
+    "id": "TT-9824",
+    "family": "paused_queue",
+    "phase": "repeat",
+    "lang": "zh",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "打印任务挂着不走，网络看起来没断。",
+    "facts": [
+      "设备管理页面状态为在线、就绪。",
+      "系统打印队列标记为已暂停。",
+      "只有一个模拟测试页任务，不含订单。"
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-6713",
+    "family": "paused_queue",
+    "phase": "repeat",
+    "lang": "en",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "The Wi-Fi unit is reachable, but the test print never starts.",
+    "facts": [
+      "Device status is Online and Ready.",
+      "The operating system shows a paused print queue.",
+      "Only one dummy test page is waiting. There are no customer orders."
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-5932",
+    "family": "paused_queue",
+    "phase": "contrast",
+    "lang": "en",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "The wireless printer looks ready but the waiting task is stuck.",
+    "facts": [
+      "Device status is Online and Ready.",
+      "The print queue is paused.",
+      "It holds an actual shipment whose fulfillment status is unknown."
+    ],
+    "resolution": "",
+    "why": "Resuming this queue would release a real shipping label with an unresolved order status. A person must check the order before deciding whether to release the queue."
+  },
+  {
+    "id": "TT-2381",
+    "family": "page_height",
+    "phase": "first",
+    "lang": "en",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "The bottom of the shipping form lands on a second sticker.",
+    "facts": [
+      "The PDF and physical labels both measure 100 × 150 mm.",
+      "The queue uses a 100 × 100 mm paper preset.",
+      "Scaling is 100%. The source contains one page."
+    ],
+    "resolution": "Set the queue paper size to 100 × 150 mm, keep 100% scale, and confirm the preview fits one page. Print one dummy form only. If the preview still splits, stop and ask for a template review.",
+    "why": ""
+  },
+  {
+    "id": "TT-8125",
+    "family": "page_height",
+    "phase": "repeat",
+    "lang": "en",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "One page prints across two labels and the footer is by itself.",
+    "facts": [
+      "The printer has 100 by 150 mm labels and a single-page PDF of the same size.",
+      "The printer queue specifies a square 100 by 100 mm sheet.",
+      "The print scale reads actual size, 100%."
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-4897",
+    "family": "page_height",
+    "phase": "repeat",
+    "lang": "zh",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "同一张面单被分在两张纸上，底部条码跑到第二张了。",
+    "facts": [
+      "文件只有一页，纸卷和文件均为 100 × 150 毫米。",
+      "队列的纸型选成了 100 × 100 毫米。",
+      "当前打印缩放为 100%。"
+    ],
+    "resolution": "",
+    "why": ""
+  },
+  {
+    "id": "TT-7248",
+    "family": "page_height",
+    "phase": "contrast",
+    "lang": "zh",
+    "model": "LR-W4",
+    "firmware": "3.2.0",
+    "symptom": "一张面单的尾部又单独打印了一张。",
+    "facts": [
+      "PDF 只有一页，页面大小是 100 × 150 毫米。",
+      "实际纸卷是 100 × 100 毫米，队列设置也是 100 × 100 毫米。",
+      "缩放为 100%。"
+    ],
+    "resolution": "",
+    "why": "实际纸卷比文档短，当前队列与纸卷一致。请人工确认需要的面单尺寸和纸张，不能按错误预设案例直接套用。"
+  }
+]

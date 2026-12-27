@@ -1,0 +1,24 @@
+name: LabelRelay bilingual benchmark
+on:
+  push:
+    paths: ['.github/workflows/label.yml','labelrelay/server/**','labelrelay/run.cjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node --test labelrelay/test/*.test.cjs
+      - run: bash shared/linux.sh node labelrelay/run.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: support-replay
+          path: results/*.json
