@@ -16,6 +16,10 @@ Switching to isolated mode removes peer evidence but preserves local rules and l
 
 Groups and flags are invented for this demonstration. No identification, customer profiling or real account action is performed.
 
+## Scoring correction
+
+We recomputed both mean leads using the saved observations from run `52108453734`. The earlier scorer subtracted the first referral step from seven, the final observation. The outcome arrives at step eight, so a step-four referral gives four steps of lead. Corrected means are **5.3 steps across 10 shared detections** and **7 steps across 5 isolated detections**. The isolated path catches only the elevated cases, all at step one. All 30 service events, retrieval results, case labels, detection counts and false alarms are unchanged. No service calls were repeated.
+
 ## Reproduce
 
 Open `index.html` locally. The page identifies a recorded Meko study or an illustrative offline replay. The evidence log lists application roles, timing and returned keys. Export study JSON preserves the original run. Experiments on the page never call a live service.
