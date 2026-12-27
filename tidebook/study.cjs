@@ -8,6 +8,11 @@ async function run(m){
   const first=m.events.length
   await m.save(roles[i],'revision-'+i,JSON.stringify({revision:i,event:sessions[i].name,values:facts[i]}))
   const hits=await m.search('planner-'+i,'Invoice lag, wholesale deposit, price and reserve floor in previous revisions',6)
+  for(let j=0;j<=i;j++)if(!hits.some(v=>v.key==='revision-'+j)){
+    const retry=await m.search('planner-'+i,'revision-'+j+' '+sessions[j].name,18)
+    const missing=retry.find(x=>x.key==='revision-'+j)
+    if(missing)hits.push(missing)
+  }
   const recalled=hits.filter(x=>x.key.startsWith('revision-')).map(h=>JSON.parse(h.text)).sort((a,b)=>a.revision-b.revision)
   if(recalled.length!==i+1||recalled.some((r,j)=>r.revision!==j))throw Error('Missing session history. Plan withheld.')
   const inputs=Object.assign({},...recalled.map(r=>r.values)),p=plan(inputs)

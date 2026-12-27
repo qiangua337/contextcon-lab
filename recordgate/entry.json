@@ -1,0 +1,6 @@
+{
+  "title": "RecordGate",
+  "theme": "06",
+  "tagline": "Preview exactly what a records request would reveal.",
+  "description": "A synthetic records office receives a request from a care partner. Three agents check the scope of permission, identity reference and expiry against versioned records. A release manifest gives the source and reason for every included or withheld field. Simulate withdrawal, mismatched subjects and billing access without sending data."
+}

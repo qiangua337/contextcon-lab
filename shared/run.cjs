@@ -57,7 +57,7 @@ async function connect(slug){
   })
   const search=(agent,query,k=5)=>call('search',agent,async actor=>{
     const amount=Math.max(1,Math.min(100,Math.trunc(k)))
-    const answer=await client.call('context_search',{...actor,query,limit:Math.min(100,Math.max(amount,Math.min(saved.size,20))),force_source:'memory'})
+    const answer=await client.call('context_search',{...actor,query,limit:Math.min(100,Math.max(amount,Math.min(saved.size+6,20))),force_source:'memory'})
     const rows=answer.results?.memory
     if(!Array.isArray(rows))throw Error('Missing memory bucket')
     const hits=[]
