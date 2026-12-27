@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Spare Season · ContextCon</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.52 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}h1,h2,h3,p,figure,ul,ol{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}button,select,input{cursor:pointer;font:inherit;color:inherit;max-width:100%}button{border:0;background:none}button,select{min-height:42px}button:hover{filter:brightness(.92)}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--hi);outline-offset:3px}a{color:inherit}button,summary,a,input,select{touch-action:manipulation}svg{display:block;max-width:100%}section,article,div,nav{min-width:0}summary{cursor:pointer}::selection{color:#091c1d;background:#dff985}small{font-size:13px}strong,b{font-weight:670}p{overflow-wrap:anywhere}.mono,code{font-family:ui-monospace,Consolas,monospace}header,footer,.bar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}.mode{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600}.mode:before{content:"";border-radius:50%;width:9px;height:9px;background:currentColor}.tag{font:700 12px/1.35 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.11em}.trace{border-top:1px solid var(--rule);padding:18px 0;font-size:14px}.trace summary{font-weight:650}.trace p{max-width:850px;padding:12px 0}.trace ol{padding:0 0 0 24px;max-height:290px;overflow:auto}.trace li{padding:9px;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}.trace li::marker{font-family:monospace}.trace code{font-size:13px}footer{padding:20px 0 30px;border-top:1px solid var(--rule);font-size:13px}#save{border:1px solid var(--rule);border-radius:6px;padding:6px 15px;font-weight:600}
+
+:root{--bg:#eeeee7;--ink:#193c32;--rule:#bcc3b7;--mut:#51675c;--hi:#db5833;--cream:#fffcf2}main{max-width:1400px;margin:auto;padding:0 4%}.logo{display:flex;align-items:center;gap:13px;font-size:25px;font-weight:820;letter-spacing:-.055em}.logo svg{width:45px}header{padding:19px 0}.cover{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;padding:28px 31px;background:#193c32;color:#f9f7eb;border-radius:16px;align-items:center;position:relative;isolation:isolate;overflow:hidden}.cover>svg{position:absolute;inset:auto auto 0 0;width:70%;z-index:-1;opacity:.17}.cover h1{font-size:clamp(36px,4.15vw,67px);letter-spacing:-.065em;line-height:1.01;margin:13px 0 15px}.cover p{max-width:500px;color:#c8d9c5;font-size:16px}.cover .tag{color:#f7d07a}.control{padding:20px;background:#fcf5de;color:var(--ink);border-radius:12px}.control input[type=range]{width:100%;accent-color:var(--ink);margin:15px 0}.control .tag{color:var(--mut)}.control b{font-size:40px;letter-spacing:-.04em;line-height:1}.control label{cursor:pointer;display:flex;gap:9px;align-items:center;font-weight:650}.control input[type=checkbox]{width:18px;height:18px;accent-color:#265f4f}.plan{padding:24px 0 16px}.plan h2{font-size:27px}.plan button{font-size:15px;text-decoration:underline}.beds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.beds button{border:1px solid var(--rule);border-radius:12px;background:var(--cream);padding:16px 19px 19px;text-align:left;transition:box-shadow .15s}.beds button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--ink);border-color:var(--ink)}.job-head{display:flex;align-items:center;gap:14px}.job-head svg{width:56px;height:56px}.job-head strong{font-size:21px;display:block;letter-spacing:-.035em}.job-head .tag{color:var(--mut)}.bench-no{display:flex;gap:8px;align-items:baseline;font-size:15px;color:#536b60;margin:15px 0 4px}.bench-no b{font-size:42px;letter-spacing:-.08em;line-height:1.1;color:var(--ink)}.rack{display:flex;gap:4px;margin:13px 0}.rack i{border-radius:2px;height:17px;flex:1;background:#e3e4db}.beds small{color:var(--mut);font-size:14px}.dispatch{display:grid;grid-template-columns:1fr 1.35fr;gap:26px;margin:24px 0 23px;padding-top:24px;border-top:2px solid var(--ink)}.dispatch h3{font-size:26px;margin:6px 0 13px}.dispatch p{font-size:15px;color:var(--mut)}.dispatch aside{padding:17px 20px;background:#fffcf2;border-radius:9px}.dispatch aside p{font-size:18px;line-height:1.45;color:var(--ink)}.dispatch .bar{gap:10px;margin-bottom:9px}.dispatch #buttons{display:flex;gap:3px}.dispatch button{padding:7px 13px;border-radius:25px;font-size:13px;font-weight:670;border:1px solid var(--rule);min-height:34px}.dispatch button[aria-pressed=true]{background:var(--ink);color:var(--cream)}.dispatch .tag{color:#52655a}.detail-row{font-size:14px;margin-top:10px}.trace,footer{color:var(--mut)}.guide{font-size:14px;margin-bottom:20px;max-width:940px;color:var(--mut)}
+@media(max-width:810px){.cover,.dispatch{grid-template-columns:1fr}.cover{padding:24px}.beds button{padding:15px 12px}.job-head{gap:8px;flex-wrap:wrap}.job-head strong{font-size:17px}.job-head svg{width:46px;height:46px}.bench-no b{font-size:36px}}@media(max-width:620px){.beds{grid-template-columns:1fr}.beds button{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}.rack,.beds small{grid-column:1/-1;margin:0}.bench-no{display:block;margin:0}.bench-no b{font-size:30px;margin-right:5px}.cover{padding:21px}.control{padding:14px}.dispatch{margin-top:19px}.plan h2{font-size:24px}}
+
+</style>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 50 44"><rect width="50" height="44" rx="14" fill="#193c32"/><path d="M9 31 20 13l5 10 5-7 11 15z" fill="#f1cc79"/><circle cx="35" cy="10" r="3" fill="#f8f7ef"/></svg>Spare Season</div><span id="mode" class="mode"></span></header>
+<section class="cover">
+<svg viewBox="0 0 900 270" id="terrain" aria-hidden="true"></svg>
+<div><div class="tag">Still Outside &nbsp; / &nbsp; Repair clinic</div><h1>Who gets a<br>workbench?</h1><p>Three gear clinics share one Saturday. Adjust capacity and compare equal allocation with a plan informed by earlier requests.</p></div>
+<div class="control"><div class="bar"><label for="cap">Available slots</label><b id="num">15</b></div><input type="range" min="3" max="30" step="1" value="15" id="cap">
+<label><input type="checkbox" id="learning" checked>Use last clinic’s feedback</label></div></section>
+<section class="bar plan"><h2>Next invitation round</h2><button id="reset">Reset planner</button></section>
+<nav id="beds" class="beds" aria-label="Choose a clinic"></nav>
+<section class="dispatch" aria-live="polite"><article id="out"></article><aside><div class="bar"><b id="ch" class="tag"></b><div id="buttons"><button data-opt="0">Offer</button><button data-opt="1">Standby</button></div></div><p id="msg"></p></aside></section>
+<p class="guide">Each clinic reserves one staffed slot first. Remaining slots follow the largest gap between weighted demand and current allocation. The planner uses an equal weight when feedback is unavailable. Synthetic responses only. Messages remain drafts.</p>
+<details class="trace"><summary id="traceLabel">Evidence log</summary><p id="traceNote"></p><ol id="events"></ol></details>
+<footer><span>ContextCon &nbsp; / &nbsp; Spare Season &nbsp; · &nbsp; Synthetic study</span><button id="save">Export study JSON ↓</button></footer>
+</main>
+<script src="./study.js"></script>
+<script src="./core.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const recorded=window.STUDY?.mode==='meko'&&!!window.STUDY.result
+const logs=Array.isArray(window.STUDY?.events)?window.STUDY.events:[]
+$('mode').textContent=recorded?'Meko · recorded replay':'Offline · illustrative replay'
+$('traceLabel').textContent=recorded?'Inspect '+logs.length+' recorded Meko operations':'How to read this illustrative replay'
+$('traceNote').textContent=(recorded?'This page replays a saved study. The log lists prior operations and their returned keys. Changes above recalculate locally.':'This page uses an in-memory example. No live Meko result is claimed. Run the study adapter with a dedicated Meko workspace to measure retrieval.')+' The source groups are separated in application logic. They are not independent access-control domains.'
+$('events').innerHTML=logs.map(e=>'<li><b>'+esc(e.agent)+'</b> · '+esc(e.op)+' · '+esc(e.scope)+' · '+esc(e.ms)+' ms<br><code>'+esc(e.query||'')+' → '+esc((e.keys||[]).join(', ')||'—')+'</code></li>').join('')
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({mode:recorded?'meko':'illustration',result:data,events:logs},null,2)],{type:'application/json'}));a.download='spare-season-study.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+const data=window.STUDY?.result||Spare.fixture()
+const colors=['#bb4826','#245747','#a17324']
+const icons=['<path d="M17 12 25 7l8 1 7 6 8 20-7 4-5-10v20H17V28l-5 10-7-4Z"/><path d="m19 12 8 8 9-8M27 21v26M20 35l4-4m6 0 4 4"/>','<rect x="11" y="12" width="33" height="36" rx="8"/><path d="M20 12V8h15v4M11 24h33M34 24v7M17 37h21v7H17z"/>','<path d="M5 43 24 11l6 1 19 31zM27 17l-6 26m6-26 9 26M3 43h49M24 10l-1-4m7 6 4-6"/>']
+$('terrain').innerHTML=Array.from({length:15},(_,i)=>'<path d="M-50 '+(240-i*12)+' Q 151 '+(65+i*13)+' 280 '+(147+i*8)+' T 548 '+(107+i*20)+' T 931 '+(29+i*23)+'" fill="none" stroke="#ecdb9f" stroke-width="1.4"/>').join('')
+let selected=0,kind=0
+function draw(){
+ const capacity=+$('cap').value,enabled=$('learning').checked
+ const rows=Spare.allocate(data.access,capacity,enabled)
+ $('num').textContent=capacity
+ $('beds').innerHTML=rows.map((r,i)=>{
+  const j=Spare.jobs[i],dots=Array.from({length:r.profile.eligible},(_,k)=>'<i '+(k<r.offers?'style="background:'+colors[i]+'"':'')+'></i>').join('')
+  return '<button data-n="'+i+'" aria-pressed="'+(selected===i)+'"><div class="job-head"><svg viewBox="0 0 55 55"><rect width="55" height="55" rx="12" fill="'+colors[i]+'"/><g stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">'+icons[i]+'</g></svg><div><span class="tag">'+j.tag+' / '+j.hours+'</span><strong>'+j.title+'</strong></div></div><div class="bench-no"><b>'+r.offers+'</b> offers</div><div class="rack">'+dots+'</div><small>'+r.standby+' standby · '+(r.observed?r.first.requested+' requests last time':r.live?'Equal weighting':'Brief required')+'</small></button>'
+ }).join('')
+ const r=rows[selected],j=Spare.jobs[selected],p=r.profile
+ $('out').innerHTML='<span class="tag">Campaign log / '+j.tag+'</span><h3>'+j.title+' · '+p.channel+'</h3><p>'+p.total+' profiles → '+p.opted+' opted in → '+p.eligible+' after a recent-contact pause.</p><div class="detail-row">'+(r.live?'Round 1 · '+r.first.requested+' requests from 10 invitations.<br>Round 2 · '+r.offers+' offers and '+r.standby+' standby drafts.':'Missing a required permission or brand summary.')+'</div>'
+ $('ch').textContent=j.channel+' draft / '+(kind?r.standby:r.offers)+' recipients'
+ $('msg').textContent=r.assets[kind]||'No draft until the brief is verified.'
+ Array.from($('buttons').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===kind))
+}
+$('cap').oninput=$('learning').onchange=draw
+$('beds').onclick=e=>{const b=e.target.closest('button');if(b){selected=+b.dataset.n;draw();$('beds').querySelector('[aria-pressed=true]').focus({preventScroll:true})}}
+$('buttons').onclick=e=>{if(e.target.tagName==='BUTTON'){kind=+e.target.dataset.opt;draw()}}
+$('reset').onclick=()=>{$('cap').value=15;$('learning').checked=true;kind=0;selected=0;draw()}
+draw()
+</script></body></html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Switchyard · ContextCon</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.52 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}h1,h2,h3,p,figure,ul,ol{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}button,select,input{cursor:pointer;font:inherit;color:inherit;max-width:100%}button{border:0;background:none}button,select{min-height:42px}button:hover{filter:brightness(.92)}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--hi);outline-offset:3px}a{color:inherit}button,summary,a,input,select{touch-action:manipulation}svg{display:block;max-width:100%}section,article,div,nav{min-width:0}summary{cursor:pointer}::selection{color:#091c1d;background:#dff985}small{font-size:13px}strong,b{font-weight:670}p{overflow-wrap:anywhere}.mono,code{font-family:ui-monospace,Consolas,monospace}header,footer,.bar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}.mode{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600}.mode:before{content:"";border-radius:50%;width:9px;height:9px;background:currentColor}.tag{font:700 12px/1.35 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.11em}.trace{border-top:1px solid var(--rule);padding:18px 0;font-size:14px}.trace summary{font-weight:650}.trace p{max-width:850px;padding:12px 0}.trace ol{padding:0 0 0 24px;max-height:290px;overflow:auto}.trace li{padding:9px;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}.trace li::marker{font-family:monospace}.trace code{font-size:13px}footer{padding:20px 0 30px;border-top:1px solid var(--rule);font-size:13px}#save{border:1px solid var(--rule);border-radius:6px;padding:6px 15px;font-weight:600}
+
+:root{--bg:#10141f;--ink:#f6f7ff;--rule:#333c52;--mut:#acb9d3;--hi:#b5a4fe;--hot:#f5c76b;--green:#71dfc3}main{max-width:1500px;margin:auto;padding:0 3.7%}header{padding:23px 0 22px;border-bottom:1px solid var(--rule)}.logo{display:flex;align-items:center;gap:13px;font-size:24px;font-weight:760;letter-spacing:-.05em}.logo svg{width:40px}.mode{color:var(--green)}.muted,.tag{color:var(--mut)}.intro{display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px;padding:30px 0 25px}.intro h1{font-size:clamp(39px,4.5vw,65px);letter-spacing:-.065em;margin:6px 0 14px}.intro h1 span{color:var(--hi)}.intro p{max-width:665px}.intro aside{display:flex;gap:15px;align-items:center}.intro aside>div{background:#222b40;border-radius:12px;padding:4px}.intro aside button{color:var(--mut);font-weight:640;font-size:15px;padding:6px 15px;border-radius:8px}.intro aside button[aria-pressed=true]{color:#11152b;background:#c7b9ff}
+.grid{display:grid;grid-template-columns:1.75fr 1fr;gap:20px}.map,.detail{border-radius:17px;background:#181f2f;border:1px solid var(--rule);padding:23px}.map h2,.detail h2{font-weight:610;letter-spacing:-.04em}.map .bar{padding-bottom:14px}.legend{font-size:13px;color:#c7cfe2;display:flex;gap:18px}.legend span,.key{display:flex;gap:6px;align-items:center}.key i,.legend i{display:inline-block;width:9px;height:9px;border-radius:50%}.canvas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.pod{background:#111827;border:1px solid var(--rule);border-radius:12px;padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:48px 5px;position:relative}.pod h3{font-size:14px;font-family:monospace;text-transform:uppercase;letter-spacing:.05em;position:absolute;inset:calc(50% - 8px) 0 auto;text-align:center;color:#c7cfe2;z-index:1;background:#111827;justify-self:center;padding:0 9px}.pod svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.pod .key{margin:auto;border:1px solid #3b4863;background:#1b2538;border-radius:22px;min-width:70px;position:relative;z-index:2;justify-content:center;font-size:14px;font-family:Consolas,monospace}.key[aria-pressed=true]{outline:2px solid white;outline-offset:2px}.pod.focus{border-color:#998ed9}.pod.focus>h3{color:#c9bcff}.detail .tag{color:var(--hi)}.detail .bar b{font-size:16px}.detail h2{font-size:35px;margin:22px 0 13px}.detail p{font-size:16px;color:#c7cfe2}.points{border-top:1px solid var(--rule);margin-top:17px;padding-top:16px}.points b{display:block;font-weight:610;font-size:16px;color:var(--ink)}.points p{font-size:14px;margin-top:4px}.points small{color:var(--mut)}.limit{padding:14px 0 0}.limit span{font-size:15px}.limit input{width:100%;margin:15px 0 0;accent-color:#c8baff}.metrics{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0 25px}.metrics article{padding:3px 22px;border-left:1px solid var(--rule)}.metrics article:first-child{border:0;padding-left:0}.metrics b{font-size:32px;display:block;font-weight:650;letter-spacing:-.04em}.metrics small{color:var(--mut)}.how{color:var(--mut);margin-bottom:22px;font-size:14px;max-width:1000px}.trace,.mode small,footer{color:#bec8db}
+@media(max-width:1120px){.grid{grid-template-columns:1.5fr 1fr}.map,.detail{padding:16px}.pod{padding:11px 5px}.pod .key{min-width:58px}.intro{grid-template-columns:1fr}}@media(max-width:930px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr;gap:16px}.metrics article:nth-child(3){border:0;padding-left:0}.pod{padding:15px 8px}}@media(max-width:620px){.canvas{grid-template-columns:1fr 1fr}.pod{padding:9px 3px;gap:37px 1px}.key{font-size:12px}.legend{gap:10px;font-size:12px}.intro aside{gap:9px}.intro aside button{font-size:14px;padding:6px 11px}.pod .key{min-width:55px}.metrics b{font-size:27px}.map,.detail{padding:12px}}
+</style>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 46 46" aria-hidden="true"><g fill="none" stroke="#b5a4fe" stroke-width="4"><path d="M5 10C30 10 15 36 41 36M5 36C30 36 15 10 41 10"/></g><g fill="#71dfc3"><circle cx="5" cy="10" r="5"/><circle cx="5" cy="36" r="5"/><circle cx="41" cy="10" r="5"/><circle cx="41" cy="36" r="5"/></g></svg>Switchyard</div><span id="mode" class="mode"></span></header>
+<section class="intro"><div><span class="tag">Analyst sandbox &nbsp; / &nbsp; 24 simulated cases</span><h1>Where do signals <span>agree?</span></h1><p class="muted">Select a case to inspect its neighbours. Change how much corroboration a reviewer needs and watch the queue respond.</p></div><aside><span class="tag">Evidence</span><div><button id="shared">Shared</button><button id="isolated">Isolated</button></div></aside></section>
+<section class="grid">
+<div class="map"><div class="bar"><h2>Case map</h2><div class="legend"><span><i style="background:var(--hot)"></i>Review</span><span><i style="background:var(--green)"></i>Observe</span></div></div>
+<div id="canvas" class="canvas"></div>
+<div class="limit"><label for="min" class="bar"><span>Required independent channels</span><b id="need" class="mono"></b></label><input type="range" min="2" max="4" value="2" step="1" id="min"></div></div>
+<aside class="detail" id="inspector" aria-live="polite"></aside>
+</section>
+<section id="metrics" class="metrics"></section>
+<p class="how">Each synthetic case has seven steps and a held-out outcome at step eight. Links indicate corroboration from a different review channel in the same fictional cluster. Elevated local concerns go to a specialist directly. No identities, live data or account actions.</p>
+<details class="trace"><summary id="traceLabel">Evidence log</summary><p id="traceNote"></p><ol id="events"></ol></details>
+<footer><span>ContextCon &nbsp; / &nbsp; Switchyard &nbsp; · &nbsp; Synthetic study</span><button id="save">Export study JSON ↓</button></footer>
+</main>
+<script src="./study.js"></script>
+<script src="./core.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const recorded=window.STUDY?.mode==='meko'&&!!window.STUDY.result
+const logs=Array.isArray(window.STUDY?.events)?window.STUDY.events:[]
+$('mode').textContent=recorded?'Meko · recorded replay':'Offline · illustrative replay'
+$('traceLabel').textContent=recorded?'Inspect '+logs.length+' recorded Meko operations':'How to read this illustrative replay'
+$('traceNote').textContent=(recorded?'This page replays a saved study. The log lists prior operations and their returned keys. Changes above recalculate locally.':'This page uses an in-memory example. No live Meko result is claimed. Run the study adapter with a dedicated Meko workspace to measure retrieval.')+' The source groups are separated in application logic. They are not independent access-control domains.'
+$('events').innerHTML=logs.map(e=>'<li><b>'+esc(e.agent)+'</b> · '+esc(e.op)+' · '+esc(e.scope)+' · '+esc(e.ms)+' ms<br><code>'+esc(e.query||'')+' → '+esc((e.keys||[]).join(', ')||'—')+'</code></li>').join('')
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({mode:recorded?'meko':'illustration',result:data,events:logs},null,2)],{type:'application/json'}));a.download='switchyard-study.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+const data=window.STUDY?.result||Yard.fixture()
+let active='A71',sharing=true
+function draw(){
+ const threshold=+$('min').value,report=Yard.decisions(data,threshold,sharing)
+ const sel=report.rows.find(x=>x.id===active)
+ $('need').textContent=sharing?threshold+' / 4':'Local only'
+ $('min').disabled=!sharing
+ $('shared').setAttribute('aria-pressed',sharing)
+ $('isolated').setAttribute('aria-pressed',!sharing)
+ $('canvas').innerHTML=data.groups.map(c=>{
+   const items=report.rows.filter(x=>x.code===c.code),pos=[[25,17],[75,17],[25,83],[75,83]]
+   const edges=[]
+   for(const i of items){
+     for(const id of i.peers){
+       const j=items.find(x=>x.id===id),a=pos[i.slot],b=pos[j.slot]
+       const focused=i.id===active||j.id===active
+       if(edges.some(e=>e.includes('id="'+esc(id)+'-'+esc(i.id)+'"')))continue
+       edges.push('<line id="'+esc(i.id+'-'+id)+'" x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+(focused?'#c7b9ff':'#46546d')+'" stroke-width="'+(focused?'1.8':'1')+'" vector-effect="non-scaling-stroke"/>')
+     }
+   }
+   return '<div class="pod '+(sel.code===c.code?'focus':'')+'"><h3>'+esc(c.alias)+'</h3><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+edges.join('')+'</svg>'+items.map(r=>'<button class="key" data-id="'+esc(r.id)+'" aria-label="Case '+esc(r.id)+(r.review?' review':' observe')+'" aria-pressed="'+(active===r.id)+'"><i style="background:var('+(r.review?'--hot':'--green')+')"></i>'+esc(r.id)+'</button>').join('')+'</div>'
+ }).join('')
+ const state=sel.review?'Review':'Observe'
+ const label=sel.incident?(sel.review?'Detected '+sel.early+' steps early':'Missed incident'):(sel.review?'False alarm':'Correct observation')
+ $('inspector').innerHTML='<div class="bar"><span class="tag">'+esc(sel.alias)+' / '+esc(sel.id)+'</span><b style="color:var('+(sel.review?'--hot':'--green')+')">'+state+'</b></div><h2>'+label+'</h2><p>'+esc(sel.reason)+'</p>'+
+   '<div class="points"><b>01 / Local observation</b><p>'+esc(Yard.channels[sel.origin])+' · '+['routine','concern','elevated'][sel.flag]+'</p></div>'+
+   '<div class="points"><b>0'+sel.reviewAt+' / Investigate peers</b><p>'+esc(sel.peers.map(id=>id+' · '+Yard.channels[report.rows.find(x=>x.id===id).origin]).join(' / ')||'No independent peer used')+'</p><small>'+sel.n+' distinct channels · '+(sharing?(data.playbook?'precedent retrieved':'no precedent available'):'sharing off')+'</small></div>'+
+   '<div class="points"><b>08 / Held-out outcome</b><p>'+(sel.incident?'Simulated incident':'Benign control')+'</p></div>'
+ $('metrics').innerHTML=[['Caught early',report.caught+' / '+report.incidents,data.isolated.caught],['False alarms',report.falseAlarms,data.isolated.falseAlarms],['Review queue',report.reviewed+' / 24',data.isolated.reviewed],['Mean steps early',report.lead??'—',data.isolated.meanLead??'—']].map(([key,val,old])=>'<article><div class="tag">'+key+'</div><b>'+val+'</b><small>Isolated · '+old+'</small></article>').join('')
+}
+$('shared').onclick=()=>{sharing=true;draw()}
+$('isolated').onclick=()=>{sharing=false;draw()}
+$('min').oninput=draw
+$('canvas').onclick=e=>{const b=e.target.closest('button');if(b){active=b.dataset.id;draw();$('canvas').querySelector('[aria-pressed=true]').focus({preventScroll:true})}}
+draw()
+</script></body></html>

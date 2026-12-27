@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schema Ferry — contract review</title><link rel="stylesheet" href="./style.css">
+<script defer src="./engine.js"></script><script defer src="./study.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 38 30" width="38" height="30" aria-hidden="true"><path fill="#284dbe" d="M1 13H37L28 24H9ZM9 3H26V11H9Z"/><path fill="none" stroke="#284dbe" stroke-width="2" d="M2 28Q8 25 14 28T26 28T36 28"/></svg>Schema Ferry</div><button id="openLog">Study log <span aria-hidden="true">↗</span></button></header>
+<main>
+<section class="lead">
+<div><p class="eyebrow">API contract review</p><h1>Can this client read<br>the new response?</h1>
+<p>Pass a server decision to a client generator, then make a separate reviewer check the result.</p></div>
+<svg class="port" role="img" aria-label="A cargo ferry carrying API fields between two ports" viewBox="0 0 490 225">
+<g stroke="#2d4bbc" fill="none" stroke-width="1.6"><path d="M5 190H485M28 202H141M255 213H434M260 199H342M45 190V85H55V190M430 190V43H441V190M5 114Q41 115 50 64Q159 204 435 45Q448 82 490 82"/><path d="M54 88H435" stroke-dasharray="1 5"/><path d="M5 159H76V192M418 192V132H478V190M448 131V88H456V131"/></g>
+<circle cx="343" cy="60" r="38" fill="#f3704f"/><g fill="#294cbd"><path d="M75 149H422L369 188H119Z"/><path d="M118 146V108H159V88H171V108H183V146Z"/><path d="M111 106H193V115H111Z"/></g>
+<g fill="#faf7f0"><path d="M128 119H141V130H128ZM146 119H159V130H146ZM164 119H177V130H164Z"/><circle cx="350" cy="166" r="4"/><circle cx="365" cy="166" r="4"/><circle cx="380" cy="166" r="4"/></g>
+<path d="M194 143V113H257V143ZM263 143V113H326V143ZM332 143V113H395V143Z" fill="#f3704f"/>
+<path d="M228 108V78H291V108ZM297 108V78H360V108Z" fill="#1c3450"/>
+<g fill="#fff" font-size="12" font-family="monospace" text-anchor="middle"><text id="fld1" x="226" y="132">sku</text><text id="fld2" x="295" y="132">units</text><text x="364" y="132">v2</text><text x="259" y="98">{ }</text><text x="328" y="98">[ ]</text></g>
+</svg>
+</section>
+<div class="tools"><label>Feature <select id="feature" aria-label="Feature"></select></label><label>Client context <select id="mode"><option value="shared">Shared decision</option><option value="cold">No memory</option><option value="stale">Stale v1 only</option><option value="review">Reviewer offline</option></select></label><span class="local">Local simulation</span></div>
+<section class="work">
+ <article>
+ <div id="ticket"></div>
+ <section class="stats" id="stats" aria-live="polite"></section>
+ <h2>Contract tests</h2><div id="tests"></div>
+ <p id="review" class="explain"></p>
+ <button id="merge" class="primary">Merge locally</button><button id="download" hidden>Download .js</button>
+ </article>
+ <article class="code"><div class="tabs" id="tabs"><button data-k="payload">Response</button><button data-k="consumer">Client</button><button data-k="service">Service</button><button data-k="record">Decision</button></div>
+ <div class="caption" id="caption"></div>
+ <pre><code id="code"></code></pre><div class="base" id="base"></div>
+ </article>
+</section>
+<section id="study"><div class="eyebrow">Shared context</div><h2 id="studyTitle">Offline comparison</h2><p id="studyText"></p><div id="measures"></div><details><summary>Which decisions did the agents retrieve?</summary><pre id="trace"></pre></details></section>
+<footer>Three synthetic API migrations. Client code uses JSDoc types. Merging produces a local file only.</footer>
+</main>
+</body></html>

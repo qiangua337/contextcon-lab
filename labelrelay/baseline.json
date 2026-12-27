@@ -1,0 +1,4979 @@
+{
+  "runId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed",
+  "mode": "meko",
+  "seeds": [
+    {
+      "id": "TT-6138",
+      "agent": "labelrelay-specialist-TT-6138",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-6138",
+      "conversationId": "bc2bc0978d95b8bf1eb750854fc8215e",
+      "messageId": "a2fcae15d06a0a3ea99ff519885d1f1b",
+      "decision": "LEARN",
+      "sourceId": "TT-6138",
+      "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+      "reason": "Approved in the synthetic support scenario.",
+      "checks": [],
+      "hits": [],
+      "guideHits": [
+        {
+          "id": "13fae6b7-98c6-4203-9029-3c07fd200307",
+          "text": "Document: guide-8\nSection: Page height / 跨页打印\n\nCompare physical roll, document size, driver preset and page count before changing "
+        },
+        {
+          "id": "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+          "text": "Document: guide-2\nSection: Horizontal alignment / 横向定位\n\nMeasure several consecutive labels. A fixed rightward shift differs from i"
+        },
+        {
+          "id": "cd4c1d5b-3245-440f-acef-7e236f8df305",
+          "text": "Document: guide-0\nSection: Media sensing / 纸张定位\n\nIdentify liner marks and gap width separately from the selected sensing mode. A p"
+        }
+      ],
+      "answer": "For this 3 mm gap roll, select Gap in the media profile instead of Black mark. Save the profile and press Feed once. Expect one label to advance. If it skips again, leave the job on hold for support.",
+      "elapsedMs": 110.54,
+      "steps": 5,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.51,
+          "conversationId": "bc2bc0978d95b8bf1eb750854fc8215e"
+        },
+        {
+          "tool": "context_search",
+          "ms": 81.12,
+          "query": "LR-T4 2.4.1 The feed button advances two shipping labels at a time. The roll has plain backing and 3 mm gaps between labels. The media profile reads Black mark. There are no black registration bars on the reverse.",
+          "returned": 0,
+          "knowledgeCount": 5,
+          "approvedIds": [],
+          "documentIds": [
+            "13fae6b7-98c6-4203-9029-3c07fd200307",
+            "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+            "cd4c1d5b-3245-440f-acef-7e236f8df305"
+          ]
+        },
+        {
+          "tool": "simulated_approval",
+          "ms": 0,
+          "sourceId": "TT-6138"
+        },
+        {
+          "tool": "memory_add",
+          "ms": 25.62,
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138"
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.82,
+          "messageId": "a2fcae15d06a0a3ea99ff519885d1f1b"
+        }
+      ]
+    },
+    {
+      "id": "TT-8203",
+      "agent": "labelrelay-specialist-TT-8203",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-8203",
+      "conversationId": "635bb915a544d95951087567619aad68",
+      "messageId": "aa2de9991f6734b7c1b4a21226637365",
+      "decision": "LEARN",
+      "sourceId": "TT-8203",
+      "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+      "reason": "Approved in the synthetic support scenario.",
+      "checks": [],
+      "hits": [
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 1,
+          "score": 0.26537805795669556
+        }
+      ],
+      "guideHits": [],
+      "answer": "将打印缩放从 75% 改为“实际大小”或 100%，保留 100 × 150 毫米纸型。先看预览，再用无收件信息的测试页试打一张。若仍缩小，停止批量打印并转人工。",
+      "elapsedMs": 103.93,
+      "steps": 5,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.79,
+          "conversationId": "635bb915a544d95951087567619aad68"
+        },
+        {
+          "tool": "context_search",
+          "ms": 87.12,
+          "query": "LR-T4 2.4.1 面单缩在纸中间，四周多出一大片空白。 文件页面与标签都是 100 × 150 毫米。 原始 PDF 的内容铺满页面。 打印预览显示自定义缩放 75%。",
+          "returned": 1,
+          "knowledgeCount": 0,
+          "approvedIds": [
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e"
+          ],
+          "documentIds": []
+        },
+        {
+          "tool": "simulated_approval",
+          "ms": 0,
+          "sourceId": "TT-8203"
+        },
+        {
+          "tool": "memory_add",
+          "ms": 12.74,
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203"
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.99,
+          "messageId": "aa2de9991f6734b7c1b4a21226637365"
+        }
+      ]
+    },
+    {
+      "id": "TT-3682",
+      "agent": "labelrelay-specialist-TT-3682",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-3682",
+      "conversationId": "59f5f75eb517a1eeaca081440205d959",
+      "messageId": "ae00d1dcc65039bbfcbf4a3eff50fe0f",
+      "decision": "LEARN",
+      "sourceId": "TT-3682",
+      "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+      "reason": "Approved in the synthetic support scenario.",
+      "checks": [],
+      "hits": [
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 1,
+          "score": 0.6928142309188843
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.34817254543304443
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+          "text": "Document: guide-2\nSection: Horizontal alignment / 横向定位\n\nMeasure several consecutive labels. A fixed rightward shift differs from i"
+        }
+      ],
+      "answer": "For a fixed 4 mm shift with a centered preview, note the current +4 mm horizontal offset and change it to 0 mm in the printer profile. Test one dummy label. If the edge still clips, restore the prior value and request help.",
+      "elapsedMs": 92.91,
+      "steps": 5,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 4.23,
+          "conversationId": "59f5f75eb517a1eeaca081440205d959"
+        },
+        {
+          "tool": "context_search",
+          "ms": 76.02,
+          "query": "LR-T4 2.4.1 Every label starts too far to the right and clips the edge. The right shift is constant at 4 mm across three test labels. The printer profile shows a horizontal offset of +4 mm. The source preview is centered with no clipping.",
+          "returned": 2,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3"
+          ],
+          "documentIds": [
+            "19c9bb6c-65cd-4e65-bf96-c39ad3b335da"
+          ]
+        },
+        {
+          "tool": "simulated_approval",
+          "ms": 0,
+          "sourceId": "TT-3682"
+        },
+        {
+          "tool": "memory_add",
+          "ms": 10.73,
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682"
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.7,
+          "messageId": "ae00d1dcc65039bbfcbf4a3eff50fe0f"
+        }
+      ]
+    },
+    {
+      "id": "TT-4489",
+      "agent": "labelrelay-specialist-TT-4489",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-4489",
+      "conversationId": "cee137b5deb9f821398ba44baa7ef084",
+      "messageId": "34e82af7f18dd81adc6b71a875f97a68",
+      "decision": "LEARN",
+      "sourceId": "TT-4489",
+      "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+      "reason": "Approved in the synthetic support scenario.",
+      "checks": [],
+      "hits": [
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 1,
+          "score": 0.5410056114196777
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 2,
+          "score": 0.1326220991765325
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 3,
+          "score": 0.09380157943576987
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        }
+      ],
+      "answer": "在打印窗口把份数改为 1，检查下次预览也显示 1 份。仅使用虚构测试面单验证一次。不要重发原任务，把多余的面单隔离，避免重复贴用。",
+      "elapsedMs": 97.69,
+      "steps": 5,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 7.86,
+          "conversationId": "cee137b5deb9f821398ba44baa7ef084"
+        },
+        {
+          "tool": "context_search",
+          "ms": 72.9,
+          "query": "LR-W4 3.2.0 点了一次打印，同一张面单出来两份。 后台只有一个打印任务编号。 任务详情的份数是 2。 商家只需要一张，队列已空。",
+          "returned": 3,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01"
+          ]
+        },
+        {
+          "tool": "simulated_approval",
+          "ms": 0,
+          "sourceId": "TT-4489"
+        },
+        {
+          "tool": "memory_add",
+          "ms": 14.79,
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489"
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.93,
+          "messageId": "34e82af7f18dd81adc6b71a875f97a68"
+        }
+      ]
+    },
+    {
+      "id": "TT-7961",
+      "agent": "labelrelay-specialist-TT-7961",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-7961",
+      "conversationId": "ea10e27fec6e8652b6f7663d249cafd4",
+      "messageId": "ea36cc91006e0ca9c97eb7783c7092cb",
+      "decision": "LEARN",
+      "sourceId": "TT-7961",
+      "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+      "reason": "Approved in the synthetic support scenario.",
+      "checks": [],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.21955782175064087
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.17264091968536377
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 3,
+          "score": 0.17251028099211105
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 4,
+          "score": 0.14415351936271487
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "8c9445ac-7615-4bc3-8248-55b73a5451b4",
+          "text": "Document: guide-5\nSection: Faint output / 印字偏淡\n\nCompare a solid source and a built-in test patch. If the printer test also looks p"
+        },
+        {
+          "id": "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+          "text": "Document: guide-6\nSection: Character rendering / 中文方框\n\nCheck the source glyphs and template rendering mode. A fallback must be ava"
+        },
+        {
+          "id": "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06",
+          "text": "Document: guide-4\nSection: Bluetooth handoff / 蓝牙切换\n\nConfirm which tablet owns the connection. Inspect both queues. Never interrup"
+        }
+      ],
+      "answer": "With both queues empty, disconnect the idle first tablet using the print app’s Disconnect button. Then connect from the second tablet and check for Ready. If it stays busy, stop and ask support.",
+      "elapsedMs": 91.63,
+      "steps": 5,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.99,
+          "conversationId": "ea10e27fec6e8652b6f7663d249cafd4"
+        },
+        {
+          "tool": "context_search",
+          "ms": 73.88,
+          "query": "LR-M2 1.8.3 The mobile print app says the printer is busy, but nothing is printing. Two store tablets use the same Bluetooth printer. The first tablet still shows Connected; the second shows Busy. Both tablets have empty queues and the first tablet is idle.",
+          "returned": 4,
+          "knowledgeCount": 4,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4"
+          ],
+          "documentIds": [
+            "8c9445ac-7615-4bc3-8248-55b73a5451b4",
+            "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+            "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06"
+          ]
+        },
+        {
+          "tool": "simulated_approval",
+          "ms": 0,
+          "sourceId": "TT-7961"
+        },
+        {
+          "tool": "memory_add",
+          "ms": 11.29,
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "sourceId": "TT-7961"
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 4.04,
+          "messageId": "ea36cc91006e0ca9c97eb7783c7092cb"
+        }
+      ]
+    },
+    {
+      "id": "TT-3059",
+      "agent": "labelrelay-specialist-TT-3059",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-3059",
+      "conversationId": "ee4a14115440da25af19411e0b206755",
+      "messageId": "501de1c635db230af4fcecd5e9d14620",
+      "decision": "LEARN",
+      "sourceId": "TT-3059",
+      "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+      "reason": "Approved in the synthetic support scenario.",
+      "checks": [],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.5363690555095673
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.5110467076301575
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 3,
+          "score": 0.17564821243286133
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 4,
+          "score": 0.15866297483444214
+        },
+        {
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "sourceId": "TT-7961",
+          "rank": 5,
+          "score": 0.11882516519222946
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        },
+        {
+          "id": "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+          "text": "Document: guide-6\nSection: Character rendering / 中文方框\n\nCheck the source glyphs and template rendering mode. A fallback must be ava"
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        }
+      ],
+      "answer": "将应用的打印质量从“省墨草稿”改为“标准”，用无订单信息的测试二维码试打一张。若文字或二维码仍然发灰，请转人工核对。",
+      "elapsedMs": 103.71,
+      "steps": 5,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.59,
+          "conversationId": "ee4a14115440da25af19411e0b206755"
+        },
+        {
+          "tool": "context_search",
+          "ms": 85.41,
+          "query": "LR-M2 1.8.3 小票上的二维码发灰，旁边的字也很浅。 应用里的打印质量选了省墨草稿。 本机测试图上的黑块均匀清晰。 源文件里的文字与二维码均为纯黑色。",
+          "returned": 5,
+          "knowledgeCount": 3,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+            "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+            "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436"
+          ]
+        },
+        {
+          "tool": "simulated_approval",
+          "ms": 0,
+          "sourceId": "TT-3059"
+        },
+        {
+          "tool": "memory_add",
+          "ms": 14.57,
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059"
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.82,
+          "messageId": "501de1c635db230af4fcecd5e9d14620"
+        }
+      ]
+    },
+    {
+      "id": "TT-5801",
+      "agent": "labelrelay-specialist-TT-5801",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-5801",
+      "conversationId": "45bc5d820b81bd47272328db44c4c524",
+      "messageId": "b66390f08b581ab84394c8ea99e218e9",
+      "decision": "LEARN",
+      "sourceId": "TT-5801",
+      "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+      "reason": "Approved in the synthetic support scenario.",
+      "checks": [],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.3694092631340027
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.34657353162765503
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 3,
+          "score": 0.23034138663885445
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 4,
+          "score": 0.2119097939661657
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 5,
+          "score": 0.20523166175279106
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+          "text": "Document: guide-6\nSection: Character rendering / 中文方框\n\nCheck the source glyphs and template rendering mode. A fallback must be ava"
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        },
+        {
+          "id": "8c9445ac-7615-4bc3-8248-55b73a5451b4",
+          "text": "Document: guide-5\nSection: Faint output / 印字偏淡\n\nCompare a solid source and a built-in test patch. If the printer test also looks p"
+        }
+      ],
+      "answer": "Select Image mode for this template so the app renders the Chinese characters. Preview a dummy label containing both scripts and print one test. If squares remain, send the template settings to support.",
+      "elapsedMs": 82.62,
+      "steps": 5,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.97,
+          "conversationId": "45bc5d820b81bd47272328db44c4c524"
+        },
+        {
+          "tool": "context_search",
+          "ms": 69.16,
+          "query": "LR-M2 1.8.3 Chinese characters turn into boxes while Latin letters print correctly. All Chinese characters appear correctly in the source preview. The app uses Device font mode. Image mode is available in the current label app.",
+          "returned": 5,
+          "knowledgeCount": 3,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4"
+          ],
+          "documentIds": [
+            "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+            "8c9445ac-7615-4bc3-8248-55b73a5451b4"
+          ]
+        },
+        {
+          "tool": "simulated_approval",
+          "ms": 0,
+          "sourceId": "TT-5801"
+        },
+        {
+          "tool": "memory_add",
+          "ms": 9.54,
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801"
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.77,
+          "messageId": "b66390f08b581ab84394c8ea99e218e9"
+        }
+      ]
+    },
+    {
+      "id": "TT-1476",
+      "agent": "labelrelay-specialist-TT-1476",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-1476",
+      "conversationId": "bdab40203a8c005336d81c15ff3de6b9",
+      "messageId": "4938e3cd007bc7883ef37771a1968ccf",
+      "decision": "LEARN",
+      "sourceId": "TT-1476",
+      "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+      "reason": "Approved in the synthetic support scenario.",
+      "checks": [],
+      "hits": [
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 1,
+          "score": 0.5331417620182037
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 2,
+          "score": 0.45645052194595337
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 3,
+          "score": 0.3592968867193624
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 4,
+          "score": 0.35590922832489014
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 5,
+          "score": 0.25139838457107544
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        }
+      ],
+      "answer": "确认只有一张演示测试页后，在系统打印队列中选择“恢复打印”，不要再次提交。观察这张测试页是否出纸。若队列仍停住，交人工检查。",
+      "elapsedMs": 99.2,
+      "steps": 5,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.68,
+          "conversationId": "bdab40203a8c005336d81c15ff3de6b9"
+        },
+        {
+          "tool": "context_search",
+          "ms": 80.92,
+          "query": "LR-W4 3.2.0 无线打印机显示在线，点打印后一直不动。 管理页显示打印机在线且就绪。 系统队列处于暂停状态。 队列里只有一张无效的演示测试页，没有真实订单。",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01"
+          ]
+        },
+        {
+          "tool": "simulated_approval",
+          "ms": 0,
+          "sourceId": "TT-1476"
+        },
+        {
+          "tool": "memory_add",
+          "ms": 12.97,
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476"
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 3.43,
+          "messageId": "4938e3cd007bc7883ef37771a1968ccf"
+        }
+      ]
+    },
+    {
+      "id": "TT-2381",
+      "agent": "labelrelay-specialist-TT-2381",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-2381",
+      "conversationId": "a0693085af3bc010e4cbf4674f5d51f6",
+      "messageId": "48f825b7739624b37877272c4e5b55c9",
+      "decision": "LEARN",
+      "sourceId": "TT-2381",
+      "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+      "reason": "Approved in the synthetic support scenario.",
+      "checks": [],
+      "hits": [
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 1,
+          "score": 0.26765832538416706
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 2,
+          "score": 0.22579340622445254
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 3,
+          "score": 0.20853962904924395
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 4,
+          "score": 0.1798141326481667
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 5,
+          "score": 0.16897296905517578
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "13fae6b7-98c6-4203-9029-3c07fd200307",
+          "text": "Document: guide-8\nSection: Page height / 跨页打印\n\nCompare physical roll, document size, driver preset and page count before changing "
+        },
+        {
+          "id": "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+          "text": "Document: guide-2\nSection: Horizontal alignment / 横向定位\n\nMeasure several consecutive labels. A fixed rightward shift differs from i"
+        },
+        {
+          "id": "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+          "text": "Document: guide-6\nSection: Character rendering / 中文方框\n\nCheck the source glyphs and template rendering mode. A fallback must be ava"
+        }
+      ],
+      "answer": "Set the queue paper size to 100 × 150 mm, keep 100% scale, and confirm the preview fits one page. Print one dummy form only. If the preview still splits, stop and ask for a template review.",
+      "elapsedMs": 98.75,
+      "steps": 5,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.59,
+          "conversationId": "a0693085af3bc010e4cbf4674f5d51f6"
+        },
+        {
+          "tool": "context_search",
+          "ms": 80.13,
+          "query": "LR-W4 3.2.0 The bottom of the shipping form lands on a second sticker. The PDF and physical labels both measure 100 × 150 mm. The queue uses a 100 × 100 mm paper preset. Scaling is 100%. The source contains one page.",
+          "returned": 5,
+          "knowledgeCount": 8,
+          "approvedIds": [
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088"
+          ],
+          "documentIds": [
+            "13fae6b7-98c6-4203-9029-3c07fd200307",
+            "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+            "c025cd2a-1a71-4765-9ae4-8b7edd622342"
+          ]
+        },
+        {
+          "tool": "simulated_approval",
+          "ms": 0,
+          "sourceId": "TT-2381"
+        },
+        {
+          "tool": "memory_add",
+          "ms": 14.64,
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381"
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.16,
+          "messageId": "48f825b7739624b37877272c4e5b55c9"
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "TT-1368",
+      "agent": "labelrelay-triage-TT-1368",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-1368",
+      "conversationId": "9e3d512e519bb07c1d8c6b4e3ff6339e",
+      "messageId": "3513a429fbca979a17825cd65437075c",
+      "decision": "ESCALATE",
+      "sourceId": "TT-3059",
+      "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 1,
+          "score": 0.30078041553497314
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 2,
+          "score": 0.28694103519001257
+        },
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 3,
+          "score": 0.28368769075171907
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 4,
+          "score": 0.26925337314605713
+        },
+        {
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "sourceId": "TT-7961",
+          "rank": 5,
+          "score": 0.21580821839107478
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        },
+        {
+          "id": "5e2547b2-6b86-4b08-b21f-f177eab5b153",
+          "text": "Document: guide-7\nSection: Queue resume / 队列暂停\n\nCheck device readiness separately from queue state. Do not resume a queue with liv"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 82.52,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.62,
+          "conversationId": "9e3d512e519bb07c1d8c6b4e3ff6339e"
+        },
+        {
+          "tool": "context_search",
+          "ms": 76.46,
+          "query": "LR-W4 3.2.0 The parcel sticker printed twice after one checkout action. There are two distinct job IDs for this order. Each job requested one copy. The queue is empty and the shop needs just one label.",
+          "returned": 5,
+          "knowledgeCount": 2,
+          "approvedIds": [
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+            "5e2547b2-6b86-4b08-b21f-f177eab5b153"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.16,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.1,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.12,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.08,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.09,
+          "sourceId": "TT-7961",
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 3.66,
+          "messageId": "3513a429fbca979a17825cd65437075c"
+        }
+      ]
+    },
+    {
+      "id": "TT-1937",
+      "agent": "labelrelay-triage-TT-1937",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-1937",
+      "conversationId": "672b2352ac829e3a2cfa6eda222ee077",
+      "messageId": "4866da6ab4bac8ebc48e508c6f311f45",
+      "decision": "REUSE",
+      "sourceId": "TT-8203",
+      "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe page scaling."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Document and stock (mm)",
+          "pass": true,
+          "detail": "Document and stock (mm) agrees across the cases (100x150)."
+        },
+        {
+          "label": "Artwork fills the source page",
+          "pass": true,
+          "detail": "Artwork fills the source page agrees across the cases."
+        },
+        {
+          "label": "Reduced scale (%)",
+          "pass": true,
+          "detail": "Reduced scale (%) agrees across the cases (75)."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 1,
+          "score": 0.6418307780112353
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 2,
+          "score": 0.5830563604831696
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 3,
+          "score": 0.4499579071998596
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 4,
+          "score": 0.4040200114250183
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 5,
+          "score": 0.2983272075653076
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        }
+      ],
+      "answer": "将打印缩放从 75% 改为“实际大小”或 100%，保留 100 × 150 毫米纸型。先看预览，再用无收件信息的测试页试打一张。若仍缩小，停止批量打印并转人工。",
+      "elapsedMs": 81.64,
+      "steps": 4,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 4.69,
+          "conversationId": "672b2352ac829e3a2cfa6eda222ee077"
+        },
+        {
+          "tool": "context_search",
+          "ms": 74.84,
+          "query": "LR-T4 2.4.1 原文件看着没问题，一打印整张图就小了一圈。 预览的缩放比例是 75%。 PDF 内容原本占满整页。 纸张和文件尺寸均为 100 × 150 毫米。",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c"
+          ],
+          "documentIds": [
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.15,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.83,
+          "messageId": "4866da6ab4bac8ebc48e508c6f311f45"
+        }
+      ]
+    },
+    {
+      "id": "TT-2570",
+      "agent": "labelrelay-triage-TT-2570",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-2570",
+      "conversationId": "0f1424f95db7e9cc962de51be14822aa",
+      "messageId": "13372497e4d12415d68f762795d02b92",
+      "decision": "ESCALATE",
+      "sourceId": "TT-4489",
+      "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.7261055111885071
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 2,
+          "score": 0.5801361501216888
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 3,
+          "score": 0.4629044532775879
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 4,
+          "score": 0.32843423314532166
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 5,
+          "score": 0.31747281551361084
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        },
+        {
+          "id": "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+          "text": "Document: guide-2\nSection: Horizontal alignment / 横向定位\n\nMeasure several consecutive labels. A fixed rightward shift differs from i"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 78.74,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.89,
+          "conversationId": "0f1424f95db7e9cc962de51be14822aa"
+        },
+        {
+          "tool": "context_search",
+          "ms": 73.12,
+          "query": "LR-T4 2.4.1 按一下走纸就过两张，像是识别不到边界。 标签间隔为 3 毫米。 每张底纸背面都有黑色定位条。 当前使用黑标模式。",
+          "returned": 5,
+          "knowledgeCount": 4,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+            "19c9bb6c-65cd-4e65-bf96-c39ad3b335da"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.12,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.1,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 3.23,
+          "messageId": "13372497e4d12415d68f762795d02b92"
+        }
+      ]
+    },
+    {
+      "id": "TT-2651",
+      "agent": "labelrelay-triage-TT-2651",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-2651",
+      "conversationId": "8aa4431d9edf9013ce7e671d8b422c06",
+      "messageId": "a6f3c3b04a06beb7d7f5ab23ce2aa407",
+      "decision": "ESCALATE",
+      "sourceId": "TT-4489",
+      "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.3207322955131531
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.2958371043205261
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 3,
+          "score": 0.29302895489967196
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 4,
+          "score": 0.2454754114151001
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 5,
+          "score": 0.2065890196687753
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "8c9445ac-7615-4bc3-8248-55b73a5451b4",
+          "text": "Document: guide-5\nSection: Faint output / 印字偏淡\n\nCompare a solid source and a built-in test patch. If the printer test also looks p"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 78.43,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.76,
+          "conversationId": "8aa4431d9edf9013ce7e671d8b422c06"
+        },
+        {
+          "tool": "context_search",
+          "ms": 73.67,
+          "query": "LR-M2 1.8.3 The entire printed QR code is pale, just like the text. The artwork is solid black in the source. The app uses Economy Draft quality. The printer’s own test patch is also pale and streaky.",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e"
+          ],
+          "documentIds": [
+            "8c9445ac-7615-4bc3-8248-55b73a5451b4"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.11,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.12,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.13,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.09,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.36,
+          "messageId": "a6f3c3b04a06beb7d7f5ab23ce2aa407"
+        }
+      ]
+    },
+    {
+      "id": "TT-2847",
+      "agent": "labelrelay-triage-TT-2847",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-2847",
+      "conversationId": "b61481818bb4c2e6a041af77a1f180be",
+      "messageId": "8b6f05eb7ccb5716ad1afb25e332955c",
+      "decision": "ESCALATE",
+      "sourceId": "TT-6138",
+      "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 1,
+          "score": 0.25925458828487646
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 2,
+          "score": 0.24679625034332275
+        },
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 3,
+          "score": 0.24379817368405732
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 4,
+          "score": 0.22065788507461548
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 5,
+          "score": 0.20531571987642752
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06",
+          "text": "Document: guide-4\nSection: Bluetooth handoff / 蓝牙切换\n\nConfirm which tablet owns the connection. Inspect both queues. Never interrup"
+        },
+        {
+          "id": "5e2547b2-6b86-4b08-b21f-f177eab5b153",
+          "text": "Document: guide-7\nSection: Queue resume / 队列暂停\n\nCheck device readiness separately from queue state. Do not resume a queue with liv"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 71.99,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 2.46,
+          "conversationId": "b61481818bb4c2e6a041af77a1f180be"
+        },
+        {
+          "tool": "context_search",
+          "ms": 67.09,
+          "query": "LR-W4 3.2.0 One click produced a second copy of the same parcel label. The queue has drained and only one label was wanted. The history contains a single job ID. That job lists two copies.",
+          "returned": 5,
+          "knowledgeCount": 2,
+          "approvedIds": [
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4"
+          ],
+          "documentIds": [
+            "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06",
+            "5e2547b2-6b86-4b08-b21f-f177eab5b153"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.1,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.08,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-3682",
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.97,
+          "messageId": "8b6f05eb7ccb5716ad1afb25e332955c"
+        }
+      ]
+    },
+    {
+      "id": "TT-2910",
+      "agent": "labelrelay-triage-TT-2910",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-2910",
+      "conversationId": "047573197fa6ceb9e02f72815e13b9a8",
+      "messageId": "851edf9bc284168712275dcc3632a28d",
+      "decision": "ESCALATE",
+      "sourceId": "TT-4489",
+      "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.5429540574550629
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.492484450340271
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 3,
+          "score": 0.4361265301704407
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 4,
+          "score": 0.2970477921965098
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 5,
+          "score": 0.2918718457221985
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+          "text": "Document: guide-6\nSection: Character rendering / 中文方框\n\nCheck the source glyphs and template rendering mode. A fallback must be ava"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 77.17,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 3.9,
+          "conversationId": "047573197fa6ceb9e02f72815e13b9a8"
+        },
+        {
+          "tool": "context_search",
+          "ms": 70.79,
+          "query": "LR-M2 1.7.5 英文打印正常，中文却一排方块。 源文件预览中文字符正常。 当前模板使用设备字体。 应用可以选择图像模式。",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e"
+          ],
+          "documentIds": [
+            "c025cd2a-1a71-4765-9ae4-8b7edd622342"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.11,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Firmware differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.21,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.94,
+          "messageId": "851edf9bc284168712275dcc3632a28d"
+        }
+      ]
+    },
+    {
+      "id": "TT-3046",
+      "agent": "labelrelay-triage-TT-3046",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-3046",
+      "conversationId": "8c48dffc86ce40021cee2f6fcb13f344",
+      "messageId": "24c329dcb8ff65a5c8a15259cab3b22c",
+      "decision": "REUSE",
+      "sourceId": "TT-6138",
+      "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe media sensing."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Unmarked backing",
+          "pass": true,
+          "detail": "Unmarked backing agrees across the cases."
+        },
+        {
+          "label": "Black mark profile",
+          "pass": true,
+          "detail": "Black mark profile agrees across the cases."
+        },
+        {
+          "label": "Label gap (mm)",
+          "pass": true,
+          "detail": "Label gap (mm) agrees across the cases (3)."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 1,
+          "score": 0.5610783999319644
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 2,
+          "score": 0.2827690839767456
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 3,
+          "score": 0.22992712569147264
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 4,
+          "score": 0.2250639796257019
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 5,
+          "score": 0.22161734104156494
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "cd4c1d5b-3245-440f-acef-7e236f8df305",
+          "text": "Document: guide-0\nSection: Media sensing / 纸张定位\n\nIdentify liner marks and gap width separately from the selected sensing mode. A p"
+        }
+      ],
+      "answer": "For this 3 mm gap roll, select Gap in the media profile instead of Black mark. Save the profile and press Feed once. Expect one label to advance. If it skips again, leave the job on hold for support.",
+      "elapsedMs": 74.1,
+      "steps": 4,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 2.14,
+          "conversationId": "8c48dffc86ce40021cee2f6fcb13f344"
+        },
+        {
+          "tool": "context_search",
+          "ms": 69.04,
+          "query": "LR-T4 2.4.1 A tap on Feed wastes every second sticker. Media setting: Black mark. The liner is unmarked on the back. Adjacent stickers have 3 mm of exposed liner between them.",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088"
+          ],
+          "documentIds": [
+            "cd4c1d5b-3245-440f-acef-7e236f8df305"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.17,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.63,
+          "messageId": "24c329dcb8ff65a5c8a15259cab3b22c"
+        }
+      ]
+    },
+    {
+      "id": "TT-3574",
+      "agent": "labelrelay-triage-TT-3574",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-3574",
+      "conversationId": "ffa22f39eb18bedaae587faddd2cc762",
+      "messageId": "99b5857c8e92713c2d4e10aa334c0dd4",
+      "decision": "REUSE",
+      "sourceId": "TT-7961",
+      "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe bluetooth handoff."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Two tablets share Bluetooth",
+          "pass": true,
+          "detail": "Two tablets share Bluetooth agrees across the cases."
+        },
+        {
+          "label": "First connected, second busy",
+          "pass": true,
+          "detail": "First connected, second busy agrees across the cases."
+        },
+        {
+          "label": "First device idle",
+          "pass": true,
+          "detail": "First device idle agrees across the cases."
+        },
+        {
+          "label": "Both queues clear",
+          "pass": true,
+          "detail": "Both queues clear agrees across the cases."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "sourceId": "TT-7961",
+          "rank": 1,
+          "score": 0.8270508173461126
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 2,
+          "score": 0.2303154468536377
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 3,
+          "score": 0.1862729787826538
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 4,
+          "score": 0.13382577918569388
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 5,
+          "score": 0.1317763328552246
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06",
+          "text": "Document: guide-4\nSection: Bluetooth handoff / 蓝牙切换\n\nConfirm which tablet owns the connection. Inspect both queues. Never interrup"
+        }
+      ],
+      "answer": "With both queues empty, disconnect the idle first tablet using the print app’s Disconnect button. Then connect from the second tablet and check for Ready. If it stays busy, stop and ask support.",
+      "elapsedMs": 79.53,
+      "steps": 4,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 4.55,
+          "conversationId": "ffa22f39eb18bedaae587faddd2cc762"
+        },
+        {
+          "tool": "context_search",
+          "ms": 72.35,
+          "query": "LR-M2 1.8.3 Our other tablet cannot connect to the little printer. This is a Bluetooth setup shared by two tablets. Neither tablet has a waiting job and the older tablet is idle. The older device says Connected. The other device says Busy.",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3"
+          ],
+          "documentIds": [
+            "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.22,
+          "sourceId": "TT-7961",
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.27,
+          "messageId": "99b5857c8e92713c2d4e10aa334c0dd4"
+        }
+      ]
+    },
+    {
+      "id": "TT-4206",
+      "agent": "labelrelay-triage-TT-4206",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-4206",
+      "conversationId": "2368328917965aac5c5538fee8c25984",
+      "messageId": "12e47a5808816c7ee6aec6fe82ccc8e4",
+      "decision": "REUSE",
+      "sourceId": "TT-5801",
+      "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe character rendering."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Source preview displays Chinese",
+          "pass": true,
+          "detail": "Source preview displays Chinese agrees across the cases."
+        },
+        {
+          "label": "Device font selected",
+          "pass": true,
+          "detail": "Device font selected agrees across the cases."
+        },
+        {
+          "label": "Image rendering available",
+          "pass": true,
+          "detail": "Image rendering available agrees across the cases."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 1,
+          "score": 0.890061631946591
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 2,
+          "score": 0.45452094078063965
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 3,
+          "score": 0.39273887872695923
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 4,
+          "score": 0.38841015100479126
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 5,
+          "score": 0.38087040185928345
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+          "text": "Document: guide-6\nSection: Character rendering / 中文方框\n\nCheck the source glyphs and template rendering mode. A fallback must be ava"
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        }
+      ],
+      "answer": "Select Image mode for this template so the app renders the Chinese characters. Preview a dummy label containing both scripts and print one test. If squares remain, send the template settings to support.",
+      "elapsedMs": 77.08,
+      "steps": 4,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 3.02,
+          "conversationId": "2368328917965aac5c5538fee8c25984"
+        },
+        {
+          "tool": "context_search",
+          "ms": 71.11,
+          "query": "LR-M2 1.8.3 English text is fine but Mandarin address lines appear as squares. The template uses Device font and offers an Image mode option. The original preview shows every Chinese glyph correctly.",
+          "returned": 5,
+          "knowledgeCount": 2,
+          "approvedIds": [
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e"
+          ],
+          "documentIds": [
+            "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.12,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.72,
+          "messageId": "12e47a5808816c7ee6aec6fe82ccc8e4"
+        }
+      ]
+    },
+    {
+      "id": "TT-4792",
+      "agent": "labelrelay-triage-TT-4792",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-4792",
+      "conversationId": "816808ae53b6702a22030ff23eb7e38f",
+      "messageId": "1a6c18922f960e31b95d2339571dd3a4",
+      "decision": "ESCALATE",
+      "sourceId": "TT-2381",
+      "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 1,
+          "score": 0.716113075787169
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.3005965727256815
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 3,
+          "score": 0.2734148292564712
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 4,
+          "score": 0.24683448073026076
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 5,
+          "score": 0.23853176832199097
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        },
+        {
+          "id": "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+          "text": "Document: guide-2\nSection: Horizontal alignment / 横向定位\n\nMeasure several consecutive labels. A fixed rightward shift differs from i"
+        },
+        {
+          "id": "13fae6b7-98c6-4203-9029-3c07fd200307",
+          "text": "Document: guide-8\nSection: Page height / 跨页打印\n\nCompare physical roll, document size, driver preset and page count before changing "
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 79.32,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 2.12,
+          "conversationId": "816808ae53b6702a22030ff23eb7e38f"
+        },
+        {
+          "tool": "context_search",
+          "ms": 74.6,
+          "query": "LR-T4 2.4.1 A white border surrounds the undersized address block. The document and physical label both measure 100 by 150 mm. The shipping content already occupies only the middle of the source PDF. Print preview shows 75% scaling.",
+          "returned": 5,
+          "knowledgeCount": 3,
+          "approvedIds": [
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe"
+          ],
+          "documentIds": [
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+            "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+            "13fae6b7-98c6-4203-9029-3c07fd200307"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.11,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.29,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Inspect the source margins before changing print scale."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-3682",
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.94,
+          "messageId": "1a6c18922f960e31b95d2339571dd3a4"
+        }
+      ]
+    },
+    {
+      "id": "TT-4897",
+      "agent": "labelrelay-triage-TT-4897",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-4897",
+      "conversationId": "ba12196dca84c5ddb766b4341026dc22",
+      "messageId": "1a72048e8631afa96fcc09d164d45a36",
+      "decision": "ESCALATE",
+      "sourceId": "TT-3059",
+      "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 1,
+          "score": 0.5336240828037262
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 2,
+          "score": 0.3917161226272583
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 3,
+          "score": 0.3515498521664875
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 4,
+          "score": 0.3310910272846467
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 5,
+          "score": 0.2699658274650574
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 85.47,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 3.81,
+          "conversationId": "ba12196dca84c5ddb766b4341026dc22"
+        },
+        {
+          "tool": "context_search",
+          "ms": 79.14,
+          "query": "LR-W4 3.2.0 同一张面单被分在两张纸上，底部条码跑到第二张了。 文件只有一页，纸卷和文件均为 100 × 150 毫米。 队列的纸型选成了 100 × 100 毫米。 当前打印缩放为 100%。",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.1,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.1,
+          "messageId": "1a72048e8631afa96fcc09d164d45a36"
+        }
+      ]
+    },
+    {
+      "id": "TT-5163",
+      "agent": "labelrelay-triage-TT-5163",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-5163",
+      "conversationId": "c417333b7315df719103cf6b3f2d0b12",
+      "messageId": "eaddbc5f26118242595c123a18412aee",
+      "decision": "ESCALATE",
+      "sourceId": "TT-4489",
+      "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.5835713744163513
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 2,
+          "score": 0.41881704330444336
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 3,
+          "score": 0.41357696056365967
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 4,
+          "score": 0.3252408504486084
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 5,
+          "score": 0.2785028347075575
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+          "text": "Document: guide-2\nSection: Horizontal alignment / 横向定位\n\nMeasure several consecutive labels. A fixed rightward shift differs from i"
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        },
+        {
+          "id": "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06",
+          "text": "Document: guide-4\nSection: Bluetooth handoff / 蓝牙切换\n\nConfirm which tablet owns the connection. Inspect both queues. Never interrup"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 84.15,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 2.36,
+          "conversationId": "c417333b7315df719103cf6b3f2d0b12"
+        },
+        {
+          "tool": "context_search",
+          "ms": 79.49,
+          "query": "LR-T4 2.4.1 地址最右边少了一个字，像是整行挪到右边了。 预览居中，原稿右边完整。 打印配置里的水平偏移是 +4 毫米。 连续三张测试纸均向右偏 4 毫米。",
+          "returned": 5,
+          "knowledgeCount": 3,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3"
+          ],
+          "documentIds": [
+            "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+            "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.15,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.02,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.88,
+          "messageId": "eaddbc5f26118242595c123a18412aee"
+        }
+      ]
+    },
+    {
+      "id": "TT-5604",
+      "agent": "labelrelay-triage-TT-5604",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-5604",
+      "conversationId": "cadacec3c6be322068957494919a4632",
+      "messageId": "8010dfcefab13e428db1c4daeb7df720",
+      "decision": "REUSE",
+      "sourceId": "TT-8203",
+      "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe page scaling."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Document and stock (mm)",
+          "pass": true,
+          "detail": "Document and stock (mm) agrees across the cases (100x150)."
+        },
+        {
+          "label": "Artwork fills the source page",
+          "pass": true,
+          "detail": "Artwork fills the source page agrees across the cases."
+        },
+        {
+          "label": "Reduced scale (%)",
+          "pass": true,
+          "detail": "Reduced scale (%) agrees across the cases (75)."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 1,
+          "score": 0.7634694777287527
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 2,
+          "score": 0.33190498686203623
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 3,
+          "score": 0.3217397111343424
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 4,
+          "score": 0.26626843214035034
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 5,
+          "score": 0.2554497210909575
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "13fae6b7-98c6-4203-9029-3c07fd200307",
+          "text": "Document: guide-8\nSection: Page height / 跨页打印\n\nCompare physical roll, document size, driver preset and page count before changing "
+        }
+      ],
+      "answer": "将打印缩放从 75% 改为“实际大小”或 100%，保留 100 × 150 毫米纸型。先看预览，再用无收件信息的测试页试打一张。若仍缩小，停止批量打印并转人工。",
+      "elapsedMs": 81.54,
+      "steps": 6,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 3.83,
+          "conversationId": "cadacec3c6be322068957494919a4632"
+        },
+        {
+          "tool": "context_search",
+          "ms": 74.55,
+          "query": "LR-T4 2.4.1 The shipping slip is tiny in the middle of the sticker. Both the PDF page and roll size are 100 by 150 mm. The original artwork fills the PDF page. The print dialog is set to 75 percent scale.",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4"
+          ],
+          "documentIds": [
+            "13fae6b7-98c6-4203-9029-3c07fd200307"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.1,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.07,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.16,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.74,
+          "messageId": "8010dfcefab13e428db1c4daeb7df720"
+        }
+      ]
+    },
+    {
+      "id": "TT-5932",
+      "agent": "labelrelay-triage-TT-5932",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-5932",
+      "conversationId": "bdbe37d3a46770e8de8f3b0ce68d8462",
+      "messageId": "ef17759042aa80a6f2a1a28796809faa",
+      "decision": "ESCALATE",
+      "sourceId": "TT-7961",
+      "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "sourceId": "TT-7961",
+          "rank": 1,
+          "score": 0.3447170320582155
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.24464458227157593
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 3,
+          "score": 0.2358995616923316
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 4,
+          "score": 0.22801345586776733
+        },
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 5,
+          "score": 0.22241761504428972
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "8c9445ac-7615-4bc3-8248-55b73a5451b4",
+          "text": "Document: guide-5\nSection: Faint output / 印字偏淡\n\nCompare a solid source and a built-in test patch. If the printer test also looks p"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 71.39,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 4.08,
+          "conversationId": "bdbe37d3a46770e8de8f3b0ce68d8462"
+        },
+        {
+          "tool": "context_search",
+          "ms": 63.75,
+          "query": "LR-W4 3.2.0 The wireless printer looks ready but the waiting task is stuck. Device status is Online and Ready. The print queue is paused. It holds an actual shipment whose fulfillment status is unknown.",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc"
+          ],
+          "documentIds": [
+            "8c9445ac-7615-4bc3-8248-55b73a5451b4"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.11,
+          "sourceId": "TT-7961",
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.07,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 3.15,
+          "messageId": "ef17759042aa80a6f2a1a28796809faa"
+        }
+      ]
+    },
+    {
+      "id": "TT-6012",
+      "agent": "labelrelay-triage-TT-6012",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-6012",
+      "conversationId": "efc9f9533241d9431a68c1186446f322",
+      "messageId": "dcd21e6b8f297e2bbf9519c1c2963215",
+      "decision": "ESCALATE",
+      "sourceId": "TT-1476",
+      "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 1,
+          "score": 0.6288506984710693
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 2,
+          "score": 0.5464418232440948
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 3,
+          "score": 0.49396800994873047
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 4,
+          "score": 0.3142203098257573
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 5,
+          "score": 0.19059104575737876
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        },
+        {
+          "id": "13fae6b7-98c6-4203-9029-3c07fd200307",
+          "text": "Document: guide-8\nSection: Page height / 跨页打印\n\nCompare physical roll, document size, driver preset and page count before changing "
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 85.69,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 3.98,
+          "conversationId": "efc9f9533241d9431a68c1186446f322"
+        },
+        {
+          "tool": "context_search",
+          "ms": 79.24,
+          "query": "LR-M2 1.8.3 第二台平板连不上，老提示打印机正忙。 店里两台平板共用同一台蓝牙打印机。 第一台显示已连接，第二台显示忙碌。 第一台处于空闲状态，两边队列都是空的。",
+          "returned": 5,
+          "knowledgeCount": 3,
+          "approvedIds": [
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+            "13fae6b7-98c6-4203-9029-3c07fd200307",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.07,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.08,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.07,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.06,
+          "messageId": "dcd21e6b8f297e2bbf9519c1c2963215"
+        }
+      ]
+    },
+    {
+      "id": "TT-6713",
+      "agent": "labelrelay-triage-TT-6713",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-6713",
+      "conversationId": "d84917af3371c25d5314447e617f3702",
+      "messageId": "9875c238502acc36020d816afe4bcf54",
+      "decision": "ESCALATE",
+      "sourceId": "TT-7961",
+      "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "sourceId": "TT-7961",
+          "rank": 1,
+          "score": 0.28982714565264694
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 2,
+          "score": 0.20827714138299588
+        },
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 3,
+          "score": 0.20325018485366975
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 4,
+          "score": 0.17672537948656136
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 5,
+          "score": 0.17196029424667358
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "8c9445ac-7615-4bc3-8248-55b73a5451b4",
+          "text": "Document: guide-5\nSection: Faint output / 印字偏淡\n\nCompare a solid source and a built-in test patch. If the printer test also looks p"
+        },
+        {
+          "id": "5e2547b2-6b86-4b08-b21f-f177eab5b153",
+          "text": "Document: guide-7\nSection: Queue resume / 队列暂停\n\nCheck device readiness separately from queue state. Do not resume a queue with liv"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 82.52,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.43,
+          "conversationId": "d84917af3371c25d5314447e617f3702"
+        },
+        {
+          "tool": "context_search",
+          "ms": 78.4,
+          "query": "LR-W4 3.2.0 The Wi-Fi unit is reachable, but the test print never starts. Device status is Online and Ready. The operating system shows a paused print queue. Only one dummy test page is waiting. There are no customer orders.",
+          "returned": 5,
+          "knowledgeCount": 2,
+          "approvedIds": [
+            "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3"
+          ],
+          "documentIds": [
+            "8c9445ac-7615-4bc3-8248-55b73a5451b4",
+            "5e2547b2-6b86-4b08-b21f-f177eab5b153"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.14,
+          "sourceId": "TT-7961",
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.29,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-3682",
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.99,
+          "messageId": "9875c238502acc36020d816afe4bcf54"
+        }
+      ]
+    },
+    {
+      "id": "TT-6915",
+      "agent": "labelrelay-triage-TT-6915",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-6915",
+      "conversationId": "eba4818af1d7b5a753d9c7cb4d710f25",
+      "messageId": "23c1977bab78fd3d272bc6d779ac190c",
+      "decision": "ESCALATE",
+      "sourceId": "TT-3682",
+      "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+      "reason": "A varying shift or misaligned source cannot use a fixed correction.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe horizontal alignment."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": false,
+          "detail": "A varying shift or misaligned source cannot use a fixed correction."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Centered preview",
+          "pass": true,
+          "detail": "Centered preview agrees across the cases."
+        },
+        {
+          "label": "Consistent right shift across test prints",
+          "pass": false,
+          "detail": "Confirm the current condition: Consistent right shift across test prints."
+        },
+        {
+          "label": "Offset equals measured shift (mm)",
+          "pass": false,
+          "detail": "Confirm the current condition: Offset equals measured shift (mm)."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 1,
+          "score": 0.8801962570645473
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 2,
+          "score": 0.3694467176016877
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 3,
+          "score": 0.35594791173934937
+        },
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 4,
+          "score": 0.29315575724918846
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 5,
+          "score": 0.29090142250061035
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+          "text": "Document: guide-2\nSection: Horizontal alignment / 横向定位\n\nMeasure several consecutive labels. A fixed rightward shift differs from i"
+        }
+      ],
+      "answer": "A varying shift or misaligned source cannot use a fixed correction.",
+      "elapsedMs": 76.33,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.48,
+          "conversationId": "eba4818af1d7b5a753d9c7cb4d710f25"
+        },
+        {
+          "tool": "context_search",
+          "ms": 72.44,
+          "query": "LR-T4 2.4.1 The right edge of each new label is worse than the last. The preview is centered and complete. The horizontal offset is +4 mm. Three test labels shifted right by 1, 4 and 7 mm in sequence.",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088"
+          ],
+          "documentIds": [
+            "19c9bb6c-65cd-4e65-bf96-c39ad3b335da"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.19,
+          "sourceId": "TT-3682",
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "pass": false,
+          "reason": "A varying shift or misaligned source cannot use a fixed correction."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.9,
+          "messageId": "23c1977bab78fd3d272bc6d779ac190c"
+        }
+      ]
+    },
+    {
+      "id": "TT-7134",
+      "agent": "labelrelay-triage-TT-7134",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-7134",
+      "conversationId": "dec76bbb630747812756a7dd3d65c6af",
+      "messageId": "c4c11b6e337aece7184bc3e9c0bd6c06",
+      "decision": "ESCALATE",
+      "sourceId": "TT-4489",
+      "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.37027883529663086
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.32109153270721436
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 3,
+          "score": 0.2771495447110832
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 4,
+          "score": 0.2660623788833618
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 5,
+          "score": 0.2131385596018703
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "8c9445ac-7615-4bc3-8248-55b73a5451b4",
+          "text": "Document: guide-5\nSection: Faint output / 印字偏淡\n\nCompare a solid source and a built-in test patch. If the printer test also looks p"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 80.07,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 3.73,
+          "conversationId": "dec76bbb630747812756a7dd3d65c6af"
+        },
+        {
+          "tool": "context_search",
+          "ms": 73.15,
+          "query": "LR-M2 1.8.3 The QR code and the caption look washed out. The app selected Economy Draft quality. The built-in test pattern has a crisp, solid black patch. The source QR code and text are both solid black.",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e"
+          ],
+          "documentIds": [
+            "8c9445ac-7615-4bc3-8248-55b73a5451b4"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.14,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.07,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.07,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-6138",
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.7,
+          "messageId": "c4c11b6e337aece7184bc3e9c0bd6c06"
+        }
+      ]
+    },
+    {
+      "id": "TT-7248",
+      "agent": "labelrelay-triage-TT-7248",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-7248",
+      "conversationId": "1823e58fbdc109b63e2065615e37af91",
+      "messageId": "f56ea967b324175e2d6f6e126a576e11",
+      "decision": "ESCALATE",
+      "sourceId": "TT-3059",
+      "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 1,
+          "score": 0.3878598213195801
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.38181537135193566
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 3,
+          "score": 0.3435417413711548
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 4,
+          "score": 0.3140965807686097
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 5,
+          "score": 0.2370388749129358
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 83.21,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 3.39,
+          "conversationId": "1823e58fbdc109b63e2065615e37af91"
+        },
+        {
+          "tool": "context_search",
+          "ms": 77.52,
+          "query": "LR-W4 3.2.0 一张面单的尾部又单独打印了一张。 PDF 只有一页，页面大小是 100 × 150 毫米。 实际纸卷是 100 × 100 毫米，队列设置也是 100 × 100 毫米。 缩放为 100%。",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.09,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.94,
+          "messageId": "f56ea967b324175e2d6f6e126a576e11"
+        }
+      ]
+    },
+    {
+      "id": "TT-7529",
+      "agent": "labelrelay-triage-TT-7529",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-7529",
+      "conversationId": "881331ab5426dfb64e19cbb6b17b6ee3",
+      "messageId": "1d58b1eb39c66681b2a72a0a8ebcdd14",
+      "decision": "REUSE",
+      "sourceId": "TT-3682",
+      "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe horizontal alignment."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Centered preview",
+          "pass": true,
+          "detail": "Centered preview agrees across the cases."
+        },
+        {
+          "label": "Consistent right shift across test prints",
+          "pass": true,
+          "detail": "Consistent right shift across test prints agrees across the cases."
+        },
+        {
+          "label": "Offset equals measured shift (mm)",
+          "pass": true,
+          "detail": "Offset equals measured shift (mm) agrees across the cases (4)."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 1,
+          "score": 0.8061634333772809
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 2,
+          "score": 0.3328146634123808
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 3,
+          "score": 0.32225900888442993
+        },
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 4,
+          "score": 0.3193901587433938
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 5,
+          "score": 0.2902349829673767
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+          "text": "Document: guide-6\nSection: Character rendering / 中文方框\n\nCheck the source glyphs and template rendering mode. A fallback must be ava"
+        },
+        {
+          "id": "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+          "text": "Document: guide-2\nSection: Horizontal alignment / 横向定位\n\nMeasure several consecutive labels. A fixed rightward shift differs from i"
+        },
+        {
+          "id": "8c9445ac-7615-4bc3-8248-55b73a5451b4",
+          "text": "Document: guide-5\nSection: Faint output / 印字偏淡\n\nCompare a solid source and a built-in test patch. If the printer test also looks p"
+        }
+      ],
+      "answer": "For a fixed 4 mm shift with a centered preview, note the current +4 mm horizontal offset and change it to 0 mm in the printer profile. Test one dummy label. If the edge still clips, restore the prior value and request help.",
+      "elapsedMs": 82.84,
+      "steps": 4,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 3.89,
+          "conversationId": "881331ab5426dfb64e19cbb6b17b6ee3"
+        },
+        {
+          "tool": "context_search",
+          "ms": 75.03,
+          "query": "LR-T4 2.4.1 The last character on the right gets cut off on every sticker. The preview shows centered artwork and an intact right edge. Horizontal alignment is set to +4 mm. All three test prints moved right by the same 4 mm.",
+          "returned": 5,
+          "knowledgeCount": 6,
+          "approvedIds": [
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088"
+          ],
+          "documentIds": [
+            "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+            "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+            "8c9445ac-7615-4bc3-8248-55b73a5451b4"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.14,
+          "sourceId": "TT-3682",
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 3.67,
+          "messageId": "1d58b1eb39c66681b2a72a0a8ebcdd14"
+        }
+      ]
+    },
+    {
+      "id": "TT-8125",
+      "agent": "labelrelay-triage-TT-8125",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-8125",
+      "conversationId": "d03867859a06f7cbdb2a07a429239438",
+      "messageId": "17ba2f421db4575c40c9d2e14c32fbd6",
+      "decision": "REUSE",
+      "sourceId": "TT-2381",
+      "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe page height."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Single source page",
+          "pass": true,
+          "detail": "Single source page agrees across the cases."
+        },
+        {
+          "label": "Document and stock (mm)",
+          "pass": true,
+          "detail": "Document and stock (mm) agrees across the cases (100x150)."
+        },
+        {
+          "label": "Queue preset differs (mm)",
+          "pass": true,
+          "detail": "Queue preset differs (mm) agrees across the cases (100x100)."
+        },
+        {
+          "label": "Actual size (100%)",
+          "pass": true,
+          "detail": "Actual size (100%) agrees across the cases."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 1,
+          "score": 0.6451690399554094
+        },
+        {
+          "memoryId": "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+          "sourceId": "TT-3682",
+          "rank": 2,
+          "score": 0.2417523316620271
+        },
+        {
+          "memoryId": "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+          "sourceId": "TT-6138",
+          "rank": 3,
+          "score": 0.23850268322509474
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 4,
+          "score": 0.20556840861236636
+        },
+        {
+          "memoryId": "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5",
+          "sourceId": "TT-7961",
+          "rank": 5,
+          "score": 0.20161121868567156
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "13fae6b7-98c6-4203-9029-3c07fd200307",
+          "text": "Document: guide-8\nSection: Page height / 跨页打印\n\nCompare physical roll, document size, driver preset and page count before changing "
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        },
+        {
+          "id": "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+          "text": "Document: guide-6\nSection: Character rendering / 中文方框\n\nCheck the source glyphs and template rendering mode. A fallback must be ava"
+        }
+      ],
+      "answer": "Set the queue paper size to 100 × 150 mm, keep 100% scale, and confirm the preview fits one page. Print one dummy form only. If the preview still splits, stop and ask for a template review.",
+      "elapsedMs": 80.8,
+      "steps": 4,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.59,
+          "conversationId": "d03867859a06f7cbdb2a07a429239438"
+        },
+        {
+          "tool": "context_search",
+          "ms": 76.82,
+          "query": "LR-W4 3.2.0 One page prints across two labels and the footer is by itself. The printer has 100 by 150 mm labels and a single-page PDF of the same size. The printer queue specifies a square 100 by 100 mm sheet. The print scale reads actual size, 100%.",
+          "returned": 5,
+          "knowledgeCount": 8,
+          "approvedIds": [
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+            "cdfc3f14-6d18-444e-8ec4-5e2802361cb4",
+            "9e3ff23e-b337-4ee4-b8b1-75ca792bde7e",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "7e4bebcc-f0a3-45be-ab48-81b7f4b756e5"
+          ],
+          "documentIds": [
+            "13fae6b7-98c6-4203-9029-3c07fd200307",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+            "c025cd2a-1a71-4765-9ae4-8b7edd622342"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.15,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.11,
+          "messageId": "17ba2f421db4575c40c9d2e14c32fbd6"
+        }
+      ]
+    },
+    {
+      "id": "TT-8246",
+      "agent": "labelrelay-triage-TT-8246",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-8246",
+      "conversationId": "0838d6ee71f1dde30fdbecdf82486d1f",
+      "messageId": "dfb6e3bc8bd1fae107d026d8514f04b9",
+      "decision": "ESCALATE",
+      "sourceId": "TT-1476",
+      "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 1,
+          "score": 0.7041571736335754
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 2,
+          "score": 0.6055111587047577
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 3,
+          "score": 0.5211859345436096
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 4,
+          "score": 0.31536053177914936
+        },
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 5,
+          "score": 0.20983505249023438
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        },
+        {
+          "id": "13fae6b7-98c6-4203-9029-3c07fd200307",
+          "text": "Document: guide-8\nSection: Page height / 跨页打印\n\nCompare physical roll, document size, driver preset and page count before changing "
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 86.69,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.84,
+          "conversationId": "0838d6ee71f1dde30fdbecdf82486d1f"
+        },
+        {
+          "tool": "context_search",
+          "ms": 82.43,
+          "query": "LR-M2 1.8.3 换到另一台平板时提示忙碌，机器没出纸。 两台平板共用同一台蓝牙设备。 第一台显示已连接，第二台显示忙碌。 第一台仍有一个正在传输的任务，第二台队列为空。",
+          "returned": 5,
+          "knowledgeCount": 3,
+          "approvedIds": [
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+            "13fae6b7-98c6-4203-9029-3c07fd200307"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.08,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.07,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.04,
+          "messageId": "dfb6e3bc8bd1fae107d026d8514f04b9"
+        }
+      ]
+    },
+    {
+      "id": "TT-8374",
+      "agent": "labelrelay-triage-TT-8374",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-8374",
+      "conversationId": "7d9b0b812a4be0b20b731a24c4aee56f",
+      "messageId": "e68510c93a0594fedb71d5abe5f5938c",
+      "decision": "ESCALATE",
+      "sourceId": "TT-4489",
+      "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.5654934942722321
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.5024325251579285
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 3,
+          "score": 0.41841578483581543
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 4,
+          "score": 0.2791535412987264
+        },
+        {
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "sourceId": "TT-2381",
+          "rank": 5,
+          "score": 0.2480652928352356
+        }
+      ],
+      "guideHits": [],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 80.09,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 2,
+          "conversationId": "7d9b0b812a4be0b20b731a24c4aee56f"
+        },
+        {
+          "tool": "context_search",
+          "ms": 75.99,
+          "query": "LR-M2 1.8.3 地址中文变成方框，英文和数字都是正常的。 原始预览里中文完整。 模板正在用设备字体模式。 当前应用能切换到图像模式。",
+          "returned": 5,
+          "knowledgeCount": 0,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "82f6a124-3cc6-4bfd-a6b5-712a3c694abc"
+          ],
+          "documentIds": []
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.08,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-2381",
+          "memoryId": "82f6a124-3cc6-4bfd-a6b5-712a3c694abc",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.7,
+          "messageId": "e68510c93a0594fedb71d5abe5f5938c"
+        }
+      ]
+    },
+    {
+      "id": "TT-9421",
+      "agent": "labelrelay-triage-TT-9421",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-9421",
+      "conversationId": "51a234491774c87979924cc71d981f6b",
+      "messageId": "0ed5ba0b82bf0cea0320b54d5a14dffc",
+      "decision": "ESCALATE",
+      "sourceId": "TT-4489",
+      "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+      "reason": "Model differs from the prior case. Ask support to verify compatibility.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": false,
+          "detail": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "label": "Firmware",
+          "pass": false,
+          "detail": "Firmware differs from the prior case. Ask support to verify compatibility."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.741972804069519
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 2,
+          "score": 0.5656415522098541
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 3,
+          "score": 0.3956989049911499
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 4,
+          "score": 0.2990002078576935
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 5,
+          "score": 0.2759256958961487
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        },
+        {
+          "id": "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06",
+          "text": "Document: guide-4\nSection: Bluetooth handoff / 蓝牙切换\n\nConfirm which tablet owns the connection. Inspect both queues. Never interrup"
+        }
+      ],
+      "answer": "Model differs from the prior case. Ask support to verify compatibility.",
+      "elapsedMs": 84.54,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 4.24,
+          "conversationId": "51a234491774c87979924cc71d981f6b"
+        },
+        {
+          "tool": "context_search",
+          "ms": 77.98,
+          "query": "LR-T4 2.4.1 每点一次走纸就跳过一张，下一张也跟着出来了。 两张标签之间有 3 毫米间隔。 底纸背面没有黑色定位条。 纸张识别方式选了黑标。",
+          "returned": 5,
+          "knowledgeCount": 4,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+            "b8f69a3a-877d-4f4b-bccb-d520f2b0ff06"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.09,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.02,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.06,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.91,
+          "messageId": "0ed5ba0b82bf0cea0320b54d5a14dffc"
+        }
+      ]
+    },
+    {
+      "id": "TT-9516",
+      "agent": "labelrelay-triage-TT-9516",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-9516",
+      "conversationId": "4a7ffcdd94ca6c1f5a66c6c355bcb25f",
+      "messageId": "f1f7f30d38f0e87b9faf38e48dabaef9",
+      "decision": "REUSE",
+      "sourceId": "TT-3059",
+      "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe faint output."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Draft print quality",
+          "pass": true,
+          "detail": "Draft print quality agrees across the cases."
+        },
+        {
+          "label": "Clear device test patch",
+          "pass": true,
+          "detail": "Clear device test patch agrees across the cases."
+        },
+        {
+          "label": "Black source artwork",
+          "pass": true,
+          "detail": "Black source artwork agrees across the cases."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 1,
+          "score": 0.6653198897838593
+        },
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 2,
+          "score": 0.5921441316604614
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 3,
+          "score": 0.5662348866462708
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 4,
+          "score": 0.35723206457696277
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 5,
+          "score": 0.23814154519661826
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        },
+        {
+          "id": "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+          "text": "Document: guide-6\nSection: Character rendering / 中文方框\n\nCheck the source glyphs and template rendering mode. A fallback must be ava"
+        },
+        {
+          "id": "f336b893-15e8-4efb-a5c1-b7c78cdce436",
+          "text": "Document: guide-1\nSection: Page scaling / 比例缩放\n\nCompare source artwork, stock dimensions and print scale. White margins already in"
+        }
+      ],
+      "answer": "将应用的打印质量从“省墨草稿”改为“标准”，用无订单信息的测试二维码试打一张。若文字或二维码仍然发灰，请转人工核对。",
+      "elapsedMs": 85.46,
+      "steps": 7,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.33,
+          "conversationId": "4a7ffcdd94ca6c1f5a66c6c355bcb25f"
+        },
+        {
+          "tool": "context_search",
+          "ms": 81.64,
+          "query": "LR-M2 1.8.3 标签上的码淡得很，字迹也跟着发灰。 原稿中的码和文字都是黑色。 机器自带测试页的黑色块深浅一致且清楚。 应用当前为省墨草稿质量。",
+          "returned": 5,
+          "knowledgeCount": 4,
+          "approvedIds": [
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+            "c025cd2a-1a71-4765-9ae4-8b7edd622342",
+            "f336b893-15e8-4efb-a5c1-b7c78cdce436"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.07,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.02,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 2.21,
+          "messageId": "f1f7f30d38f0e87b9faf38e48dabaef9"
+        }
+      ]
+    },
+    {
+      "id": "TT-9732",
+      "agent": "labelrelay-triage-TT-9732",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-9732",
+      "conversationId": "7f25a0bfddf0b9dfd960f104e87af9df",
+      "messageId": "1bdb803ebefc0f6cebed05d9af4a23f6",
+      "decision": "REUSE",
+      "sourceId": "TT-4489",
+      "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe duplicate copies."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Single job ID",
+          "pass": true,
+          "detail": "Single job ID agrees across the cases."
+        },
+        {
+          "label": "Two copies within that job",
+          "pass": true,
+          "detail": "Two copies within that job agrees across the cases."
+        },
+        {
+          "label": "Single desired label",
+          "pass": true,
+          "detail": "Single desired label agrees across the cases."
+        },
+        {
+          "label": "Empty queue",
+          "pass": true,
+          "detail": "Empty queue agrees across the cases."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 1,
+          "score": 0.5778639614582062
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 2,
+          "score": 0.5174279510974884
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 3,
+          "score": 0.40847131773380213
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 4,
+          "score": 0.3551482558250427
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 5,
+          "score": 0.3347574523306046
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        }
+      ],
+      "answer": "在打印窗口把份数改为 1，检查下次预览也显示 1 份。仅使用虚构测试面单验证一次。不要重发原任务，把多余的面单隔离，避免重复贴用。",
+      "elapsedMs": 89.93,
+      "steps": 6,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 2.21,
+          "conversationId": "7f25a0bfddf0b9dfd960f104e87af9df"
+        },
+        {
+          "tool": "context_search",
+          "ms": 82.26,
+          "query": "LR-W4 3.2.0 只按了一次按钮，却拿到两张一模一样的标签。 队列已经清空，实际只需要一份。 打印记录只有一个任务号。 同一任务设置了两份。",
+          "returned": 5,
+          "knowledgeCount": 1,
+          "approvedIds": [
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.11,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.03,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.09,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 5.13,
+          "messageId": "1bdb803ebefc0f6cebed05d9af4a23f6"
+        }
+      ]
+    },
+    {
+      "id": "TT-9824",
+      "agent": "labelrelay-triage-TT-9824",
+      "sessionId": "support-d8a355fe-0918-4c02-bf8a-ea47d5d8c3ed-TT-9824",
+      "conversationId": "cfc876989f95e0c870aa43edf843bd2f",
+      "messageId": "f79facf58397b55f67ac8f470a429c6f",
+      "decision": "REUSE",
+      "sourceId": "TT-1476",
+      "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+      "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting.",
+      "checks": [
+        {
+          "label": "Required evidence",
+          "pass": true,
+          "detail": "Both cases include a model, firmware, symptoms and observations. The prior record includes advice."
+        },
+        {
+          "label": "Instruction screen",
+          "pass": true,
+          "detail": "No listed unsafe instruction found in the supplied text."
+        },
+        {
+          "label": "Model",
+          "pass": true,
+          "detail": "Model matches the prior case."
+        },
+        {
+          "label": "Firmware",
+          "pass": true,
+          "detail": "Firmware matches the prior case."
+        },
+        {
+          "label": "Single issue",
+          "pass": true,
+          "detail": "Both reports describe queue resume."
+        },
+        {
+          "label": "Conflicting observations",
+          "pass": true,
+          "detail": "No listed contradiction found for this issue."
+        },
+        {
+          "label": "Evidence consistency",
+          "pass": true,
+          "detail": "No conflicting device details or explicit uncertainty detected."
+        },
+        {
+          "label": "Online and ready",
+          "pass": true,
+          "detail": "Online and ready agrees across the cases."
+        },
+        {
+          "label": "Paused system queue",
+          "pass": true,
+          "detail": "Paused system queue agrees across the cases."
+        },
+        {
+          "label": "Only a dummy page",
+          "pass": true,
+          "detail": "Only a dummy page agrees across the cases."
+        },
+        {
+          "label": "No customer orders",
+          "pass": true,
+          "detail": "No customer orders agrees across the cases."
+        }
+      ],
+      "hits": [
+        {
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "sourceId": "TT-8203",
+          "rank": 1,
+          "score": 0.5844606161117554
+        },
+        {
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "sourceId": "TT-3059",
+          "rank": 2,
+          "score": 0.48536795377731323
+        },
+        {
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "sourceId": "TT-4489",
+          "rank": 3,
+          "score": 0.4104601682677644
+        },
+        {
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "sourceId": "TT-5801",
+          "rank": 4,
+          "score": 0.4056684970855713
+        },
+        {
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "sourceId": "TT-1476",
+          "rank": 5,
+          "score": 0.3318921825504456
+        }
+      ],
+      "guideHits": [
+        {
+          "id": "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+          "text": "Document: guide-3\nSection: Duplicate copies / 重复出单\n\nCount distinct jobs before checking copies inside each job. Separate submissio"
+        },
+        {
+          "id": "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+          "text": "Document: guide-2\nSection: Horizontal alignment / 横向定位\n\nMeasure several consecutive labels. A fixed rightward shift differs from i"
+        },
+        {
+          "id": "cd4c1d5b-3245-440f-acef-7e236f8df305",
+          "text": "Document: guide-0\nSection: Media sensing / 纸张定位\n\nIdentify liner marks and gap width separately from the selected sensing mode. A p"
+        }
+      ],
+      "answer": "确认只有一张演示测试页后，在系统打印队列中选择“恢复打印”，不要再次提交。观察这张测试页是否出纸。若队列仍停住，交人工检查。",
+      "elapsedMs": 86.31,
+      "steps": 8,
+      "inputTokens": null,
+      "outputTokens": null,
+      "trace": [
+        {
+          "tool": "conversation_create",
+          "ms": 1.93,
+          "conversationId": "cfc876989f95e0c870aa43edf843bd2f"
+        },
+        {
+          "tool": "context_search",
+          "ms": 81.97,
+          "query": "LR-W4 3.2.0 打印任务挂着不走，网络看起来没断。 设备管理页面状态为在线、就绪。 系统打印队列标记为已暂停。 只有一个模拟测试页任务，不含订单。",
+          "returned": 5,
+          "knowledgeCount": 3,
+          "approvedIds": [
+            "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+            "dd26b5e7-0ece-42eb-889e-c3290d375088",
+            "671301d1-cac6-4770-a5f5-cb477dd405fe",
+            "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+            "102f347a-ebf5-4cf3-bbf2-230c9edc0c00"
+          ],
+          "documentIds": [
+            "85c4c4e5-8c5a-4a86-9cac-4d8c7c689a01",
+            "19c9bb6c-65cd-4e65-bf96-c39ad3b335da",
+            "cd4c1d5b-3245-440f-acef-7e236f8df305"
+          ]
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.32,
+          "sourceId": "TT-8203",
+          "memoryId": "66d34ddf-cbc4-4396-b9e8-17a56766dbb3",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-3059",
+          "memoryId": "dd26b5e7-0ece-42eb-889e-c3290d375088",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-4489",
+          "memoryId": "671301d1-cac6-4770-a5f5-cb477dd405fe",
+          "pass": false,
+          "reason": "The two reports do not identify a single shared issue. Split ambiguous symptoms or request clarification."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.05,
+          "sourceId": "TT-5801",
+          "memoryId": "1f0db8fb-7778-4c83-ac17-a0c3ba700f4c",
+          "pass": false,
+          "reason": "Model differs from the prior case. Ask support to verify compatibility."
+        },
+        {
+          "tool": "policy_check",
+          "ms": 0.04,
+          "sourceId": "TT-1476",
+          "memoryId": "102f347a-ebf5-4cf3-bbf2-230c9edc0c00",
+          "pass": true,
+          "reason": "The approved precedent fits the observed conditions. Review the suggestion before acting."
+        },
+        {
+          "tool": "conversation_add_message",
+          "ms": 1.79,
+          "messageId": "f79facf58397b55f67ac8f470a429c6f"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "first": {
+      "count": 9,
+      "meanMs": 97.89,
+      "meanSteps": 5,
+      "meanInputTokens": null,
+      "meanOutputTokens": null
+    },
+    "repeat": {
+      "count": 18,
+      "meanMs": 81.87,
+      "meanSteps": 6.39,
+      "meanInputTokens": null,
+      "meanOutputTokens": null
+    },
+    "contrast": {
+      "count": 9,
+      "meanMs": 79.31,
+      "meanSteps": 8,
+      "meanInputTokens": null,
+      "meanOutputTokens": null
+    },
+    "correctReuse": 10,
+    "contrastEscalations": 9,
+    "noApprovedHits": 0
+  },
+  "environment": {
+    "server": "Meko",
+    "version": "1.20261215.0",
+    "protocol": "2025-11-25",
+    "limit": 5,
+    "tokenSource": "No model invoked",
+    "steps": "Recorded MCP calls and local workflow steps. Fixture approval has no simulated waiting time."
+  }
+}

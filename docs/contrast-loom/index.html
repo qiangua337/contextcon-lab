@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contrast Loom — accessible component lab</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./engine.js"></script><script defer src="./study.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<header><div class="logo"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><path d="M8 6v30M20 6v30M32 6v30" stroke="#e4ccff" stroke-width="7"/><path d="M2 13h24M29 13h10M2 27h12m3 0h22" stroke="#ffc38e" stroke-width="6"/></svg>Contrast Loom</div><a href="#history">Study results ↗</a></header>
+<main>
+<div class="overline">Storefront lab / local playground</div>
+<h1>Can shoppers read the status?</h1>
+<p class="intro">Change a swatch. Watch the CSS writer repair the color and a React writer add the missing words.</p>
+<section class="board">
+ <aside><label for="sample">Component</label><select id="sample"></select>
+ <div class="swatches">
+  <label for="ink">Text color</label><label for="paper">Background</label>
+  <input id="ink" type="color"><input type="color" id="paper"><output for="ink" id="inkValue"></output><output for="paper" id="paperValue"></output>
+ </div>
+ <label for="goal">Contrast target</label><div class="inline"><select id="goal"><option value="4.5">4.5:1</option><option value="7">7:1</option></select><button id="reset">Reset</button></div>
+ <fieldset><legend>Share review decisions</legend>
+  <label><input type="checkbox" id="withStyle" checked>CSS writer</label>
+  <label><input type="checkbox" id="withText" checked>React writer</label>
+  <label><input type="checkbox" id="withReview" checked>Independent reviewer</label>
+ </fieldset>
+ </aside>
+ <article>
+ <section class="stage" id="stage"><div class="state"><p>Original</p><div class="scene" id="before"></div><p id="r1"></p></div><div class="state"><p>Rebuilt</p><div class="scene" id="after"></div><p id="r2"></p></div></section>
+ <div class="summary"><div><h2 id="headline" aria-live="polite"></h2><p id="adjust"></p></div><button class="cta" id="save">Download module</button></div>
+ <div class="checks" id="checks"></div>
+ </article>
+</section>
+<section class="inspect">
+ <div><div class="overline">Component output</div><h2>Inspect the patch</h2><p>Both generators use one design decision each. Turn either off to reproduce the old behavior. The reviewer checks both records before allowing an export.</p>
+ <div class="nav"><button id="css">CSS</button><button id="js">React</button><button id="rule">Rules</button></div></div>
+ <pre><code id="code"></code></pre>
+</section>
+<section id="history"><div id="mode" class="overline"></div><h2 id="study"></h2><p id="desc"></p><div id="runs"></div><details><summary>Inspect retrieval records</summary><pre id="events"></pre></details></section>
+<footer>Checks cover solid sRGB color pairs and selected markup only. Keyboard, screen reader and user testing still matter. See W3C guidance on <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">text contrast</a> and <a href="https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html">color cues</a>.</footer>
+</main></body></html>

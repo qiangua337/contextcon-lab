@@ -35,7 +35,9 @@ function allocate(access,capacity=15,learn=true){
  const weight=eligible.reduce((a,r)=>a+r.rate,0)
  for(let i=eligible.length;i<capacity&&eligible.length;i++){
    const gap=r=>capacity*r.rate/weight-r.slots
-   const best=eligible.reduce((a,r)=>gap(r)>gap(a)+1e-9?r:a)
+   const remaining=eligible.filter(r=>r.slots<r.profile.eligible)
+   if(!remaining.length)break
+   const best=remaining.reduce((a,r)=>gap(r)>gap(a)+1e-9?r:a)
    best.slots++
  }
  for(const r of rows) {

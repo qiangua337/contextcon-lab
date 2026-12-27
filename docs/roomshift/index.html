@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RoomShift | Floor control</title><link href="room.css" rel="stylesheet"></head>
+<body>
+<header><div class="shell nav"><strong><i></i>RoomShift</strong><span class="micro">WEST HALL / LEVEL 01</span><button id="audit">↓ &nbsp; Audit report</button></div></header>
+<main class="shell">
+<div class="headline"><div><span class="micro">VENUE OPERATIONS</span><h1>Find a backup room</h1></div><label>Rebooking drill<select id="select"></select></label></div>
+<div id="stage">
+<section id="map"></section><section class="editor"><div id="choice" aria-live="polite"></div>
+<form id="controls">
+<label>Attendees<input name="size" type="number" min="1" max="1000" required></label><label>Close one door<select name="closed"><option value="">No closure</option></select></label>
+<label class="check"><input name="access" type="checkbox">Step-free access required</label>
+<button class="blue" type="submit">Replay route →</button><button id="reset" type="button">Reset</button>
+</form></section>
+</div>
+<div class="lower"><section><div class="title"><h2>Room comparison</h2><span class="micro">SHORTEST WALK FIRST</span></div><div id="list"></div></section>
+<section><div class="title"><h2>Decision trail</h2><span id="source" class="micro"></span></div><div id="trail"></div></section>
+</div>
+<footer><span>12 independent fictional drills. No room is actually reserved.</span><span id="score"></span></footer>
+</main>
+<script src="./study.js"></script><script src="./logic.js"></script><script src="./room.js"></script>
+</body></html>

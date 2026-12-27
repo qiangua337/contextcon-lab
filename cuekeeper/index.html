@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CueKeeper · Caption support lab</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./engine.js"></script><script defer src="./study.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<header><h1><span aria-hidden="true">CC</span>CueKeeper</h1><div><a href="#study">Replay study</a><button id="reset">Reset desk</button></div></header>
+<main>
+<div class="bar"><div><p class="kicker">Caption support / rehearsal desk</p><h2>What changed between shows?</h2></div>
+<label>Incident <select id="family"></select></label></div>
+<section class="desk">
+<article>
+<div class="screen">
+<svg viewBox="0 0 720 383" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="stage" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#182334"/><stop offset="1" stop-color="#76517d"/></linearGradient>
+<linearGradient id="down" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#ffb090" stop-opacity=".6"/><stop offset="1" stop-color="#ffb090" stop-opacity=".04"/></linearGradient>
+</defs>
+<rect width="720" height="383" fill="url(#stage)"/>
+<path d="M80 0H100L405 310H145ZM505 0H528L432 310H220Z" fill="url(#down)"/>
+<path d="M165 0H185L460 332H300ZM620 0H645L562 310H361Z" opacity=".44" fill="url(#down)"/>
+<g transform="translate(360 189)" fill="none" stroke="#ffc1ad" stroke-width="1.35" opacity=".67">
+<ellipse rx="169" ry="120" transform="rotate(-20)"/><ellipse rx="169" ry="120" transform="rotate(-10)"/><ellipse rx="169" ry="120" transform="rotate(0)"/><ellipse rx="169" ry="120" transform="rotate(10)"/><ellipse rx="169" ry="120" transform="rotate(20)"/>
+</g>
+<text x="360" y="171" text-anchor="middle" fill="#ffdbb6" font-size="53" font-family="Georgia" letter-spacing="-2">Afterlight</text>
+<text x="360" y="206" text-anchor="middle" fill="#ffe3d8" font-size="10" font-family="system-ui" letter-spacing="6">SUMMER SESSIONS</text>
+<path fill="#2a263d" d="M0 307H720V383H0Z"/><path fill="#ffaf89" d="M0 307H720V310H0Z"/>
+<g id="crowd" fill="#181928"></g></svg>
+<div class="stamp" id="stamp">REHEARSAL</div><div class="time" id="clock"></div>
+<div id="captions" aria-live="off"></div></div>
+<div class="transport"><button id="play" aria-label="Play rehearsal">▶</button><input type="range" min="0" max="16000" value="6300" step="100" aria-label="Rehearsal playhead" id="position"><span>00:16</span></div>
+<div class="tracks"><div class="track">Voice<span id="voice"></span></div><div class="track">Text<span id="cues"></span></div></div>
+<div class="hint">Simulated stage with silent cues. The player only illustrates the selected setting.</div>
+</article>
+<aside><div class="tabs" id="modes"><button data-n="0">First call</button><button data-n="1">Repeat A</button><button data-n="2">Repeat B</button><button data-n="3">Near miss</button></div>
+<div id="story"><p id="meta"></p><h3 id="title"></h3><dl id="facts"></dl>
+<div id="status" aria-live="polite"></div><p id="answer"></p>
+<div id="choices"></div>
+<details><summary>Inspect context</summary><div id="log"></div></details>
+</div></aside>
+</section>
+<section class="history" id="study"><p class="kicker" id="mode"></p><h2>Did the second shift save work?</h2>
+<div id="comparison"></div><p id="explain"></p>
+<details><summary>How we measured the replay</summary><p>Each case starts with a search and a decision message. The first case includes a scripted operator review and a save. Subsequent cases require matching observations and a retrieved approval. Near misses need human help.</p><p>Tokens here count Unicode word or number runs and individual punctuation or symbol characters in query text, returned record bodies, conversation payloads and saved text. This measures text volume, not model billing. Time includes adapter calls and local checks, excluding human response time and initial guide setup.</p><pre id="record"></pre></details></section>
+<footer>Fictional shows and synthetic tickets. This tool has no connection to live caption feeds or production controls.</footer>
+</main></body></html>

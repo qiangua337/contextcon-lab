@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Signal Ferry · ContextCon</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.52 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}h1,h2,h3,p,figure,ul,ol{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}button,select,input{cursor:pointer;font:inherit;color:inherit;max-width:100%}button{border:0;background:none}button,select{min-height:42px}button:hover{filter:brightness(.92)}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--hi);outline-offset:3px}a{color:inherit}button,summary,a,input,select{touch-action:manipulation}svg{display:block;max-width:100%}section,article,div,nav{min-width:0}summary{cursor:pointer}::selection{color:#091c1d;background:#dff985}small{font-size:13px}strong,b{font-weight:670}p{overflow-wrap:anywhere}.mono,code{font-family:ui-monospace,Consolas,monospace}header,footer,.bar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}.mode{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600}.mode:before{content:"";border-radius:50%;width:9px;height:9px;background:currentColor}.tag{font:700 12px/1.35 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.11em}.trace{border-top:1px solid var(--rule);padding:18px 0;font-size:14px}.trace summary{font-weight:650}.trace p{max-width:850px;padding:12px 0}.trace ol{padding:0 0 0 24px;max-height:290px;overflow:auto}.trace li{padding:9px;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}.trace li::marker{font-family:monospace}.trace code{font-size:13px}footer{padding:20px 0 30px;border-top:1px solid var(--rule);font-size:13px}#save{border:1px solid var(--rule);border-radius:6px;padding:6px 15px;font-weight:600}
+
+:root{--bg:#f4f4ed;--ink:#0b3334;--hi:#e15d31;--rule:#c3d0c8;--mut:#4b6869}
+main{width:min(1350px,92%);margin:auto}header{border-bottom:1px solid var(--rule);padding:24px 0}.brand{font-weight:760;letter-spacing:-.055em;font-size:26px;display:flex;gap:12px;align-items:center}.brand svg{width:55px}.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:45px;align-items:end;padding:43px 0 38px}.hero h1{font:normal clamp(46px,5vw,78px)/1.01 Georgia,serif;letter-spacing:-.055em;max-width:780px;margin-top:14px}.hero i{color:#056864}.hero p{font-size:18px;color:var(--mut);max-width:450px}.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--rule);padding:22px 0;margin-bottom:30px}.stats div{padding:3px 22px;border-left:1px solid var(--rule)}.stats div:first-child{border:0;padding-left:0}.stats b{display:block;line-height:1.2;font-size:38px;letter-spacing:-.05em}.stats small{display:block;color:var(--mut);margin-top:4px}.work{display:grid;grid-template-columns:250px 1fr;gap:28px}.rail h2{font-size:22px}.rail select{border:0;background:transparent;font-size:14px}.cases{display:grid;gap:6px;max-height:603px;overflow:auto;padding:3px 8px 4px 2px;margin-top:10px}.cases button{border-radius:9px;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:13px 12px;font-weight:650;text-align:left;border:1px solid var(--rule)}.cases button[aria-pressed=true]{color:white;background:#14605b;border-color:#14605b}.cases small{font-weight:500}.chart{overflow:hidden;background:#0b3638;color:#f8f8f2;border-radius:17px;padding:23px 25px}.chart h2{font-size:32px;letter-spacing:-.03em}.chart select{background:#1f5151;border:1px solid #63908b;border-radius:6px;padding:6px 10px}.chart .tag{color:#b3dfd6}.scroll{overflow:auto}.chart svg{width:100%;min-width:670px}.ctrl{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.ctrl label{font-size:14px;display:flex;gap:8px;align-items:center}.ctrl button{color:#c2e8d9;font-weight:650;text-decoration:underline}.verdict{display:grid;grid-template-columns:1fr 1.2fr;gap:17px;margin-top:18px}.card{padding:21px;background:white;border-radius:14px;border:1px solid var(--rule)}.card h3{margin:11px 0;font-size:25px}.card p{color:var(--mut)}.card li{font-size:14px;border-top:1px solid #dbe2de;list-style:none;padding-top:8px;margin-top:8px}.card li b{display:block}.how{margin:24px 0;color:var(--mut);font-size:14px;max-width:1020px}.hot{color:#a23a11}.card .tag{color:#196762}.card small{color:#466462}.cases button:hover{border-color:#0a6a5f}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:18px;padding:30px 0}.work{grid-template-columns:1fr;gap:12px}.cases{display:flex;max-height:none;overflow-x:auto}.cases button{min-width:136px;display:grid}.stats{grid-template-columns:1fr 1fr;gap:18px 4px}.stats div:nth-child(3){padding-left:0;border-left:0}.chart{padding:17px}.verdict{grid-template-columns:1fr}.chart h2{font-size:26px}.stats b{font-size:32px}.hero p{font-size:16px}}
+
+</style>
+</head>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 60 44" aria-hidden="true"><path fill="#e96c3d" d="M22 3h12v15H22z"/><path fill="#106361" d="M12 9h8v10h21v-8h6v9h11L48 34H11L2 19h10z"/><path d="M1 39q7-5 14 0t14 0t14 0t16 0" stroke="#14605b" stroke-width="4" fill="none"/></svg>Signal Ferry</div><span class="mode" id="mode"></span></header>
+<section class="hero"><div><div class="tag">Synthetic incident review &nbsp; / &nbsp; 16 cases</div><h1>Who saw the<br><i>second signal?</i></h1></div><p>Replay a support shift. Compare four teams working alone with the same teams sharing warnings. Remove one observation to test the decision.</p></section>
+<section id="stats" class="stats"></section>
+<section class="work"><nav class="rail"><div class="bar"><h2>Case files</h2><select aria-label="Filter cases" id="filter"><option value="all">All</option><option value="flag">Reviewed</option><option value="fp">False alarms</option><option value="miss">Missed</option></select></div><div class="cases" id="cases"></div></nav>
+<article><div class="chart"><div class="bar"><h2 id="title"></h2><select id="sharing" aria-label="Agent context"><option value="shared">Shared warnings</option><option value="alone">Isolated teams</option></select></div><div class="scroll" id="chart"></div><div class="ctrl"><label>Remove evidence<select aria-label="Remove evidence in this replay" id="omit"></select></label><button id="reset">Reset case</button><small>Local replay only</small></div></div><div id="verdict" class="verdict" aria-live="polite"></div></article></section>
+<p class="how"><b>Reading the chart.</b> Each case has six observation steps and a sealed outcome at step seven. Only warning summaries enter shared memory. Review lead counts events before the outcome, averaged across detected incidents. Compare false alarms alongside recall. All records are simulated. No account action is available.</p>
+<details class="trace"><summary id="traceLabel">Evidence log</summary><p id="traceNote"></p><ol id="events"></ol></details>
+<footer><span>ContextCon &nbsp; / &nbsp; Signal Ferry &nbsp; · &nbsp; Synthetic study</span><button id="save">Export study JSON ↓</button></footer>
+</main>
+<script src="./study.js"></script>
+<script src="./core.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const recorded=window.STUDY?.mode==='meko'&&!!window.STUDY.result
+const logs=Array.isArray(window.STUDY?.events)?window.STUDY.events:[]
+$('mode').textContent=recorded?'Meko · recorded replay':'Offline · illustrative replay'
+$('traceLabel').textContent=recorded?'Inspect '+logs.length+' recorded Meko operations':'How to read this illustrative replay'
+$('traceNote').textContent=(recorded?'This page replays a saved study. The log lists prior operations and their returned keys. Changes above recalculate locally.':'This page uses an in-memory example. No live Meko result is claimed. Run the study adapter with a dedicated Meko workspace to measure retrieval.')+' The source groups are separated in application logic. They are not independent access-control domains.'
+$('events').innerHTML=logs.map(e=>'<li><b>'+esc(e.agent)+'</b> · '+esc(e.op)+' · '+esc(e.scope)+' · '+esc(e.ms)+' ms<br><code>'+esc(e.query||'')+' → '+esc((e.keys||[]).join(', ')||'—')+'</code></li>').join('')
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({mode:recorded?'meko':'illustration',result:data,events:logs},null,2)],{type:'application/json'}));a.download='signal-ferry-study.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+
+const data=window.STUDY?.result||Ferry.fixture()
+const cases=data.cases
+let selected=cases[0]
+const name=r=>r.review?'Review':'Observe'
+function scores(){
+  $('stats').innerHTML=[['Early reviews',data.shared.caught+' / '+data.shared.incidents,'Isolated '+data.solo.caught+' / '+data.solo.incidents],['False alarms',data.shared.falseAlarms,'Isolated '+data.solo.falseAlarms],['Mean steps early',data.shared.meanLead??'—','Isolated '+(data.solo.meanLead??'—')],['Stream length',data.eventCount,'4 teams · 16 outcomes']].map(([lab,num,base])=>'<div><span class="tag">'+lab+'</span><b>'+num+'</b><small>'+base+'</small></div>').join('')
+}
+function nav(){
+ const rows=cases.filter(c=>({all:true,flag:c.result.review,fp:c.result.review&&!c.incident,miss:!c.result.review&&c.incident})[$('filter').value])
+ $('cases').innerHTML=rows.length?rows.map(c=>'<button aria-pressed="'+(selected.id===c.id)+'" data-pick="'+esc(c.id)+'">'+esc(c.id)+'<small>'+name(c.result)+'</small></button>').join(''):'<p>No matching cases. The last selected file is still open.</p>'
+}
+function pick(c){
+ selected=c
+ $('omit').innerHTML='<option value="">Keep all</option>'+c.events.filter(e=>e.level).map(e=>'<option value="'+esc(e.key)+'">'+e.step+' · '+Ferry.titles[e.channel]+'</option>').join('')
+ $('sharing').value='shared'
+ nav();draw()
+}
+function draw(){
+ const c=selected,omit=$('omit').value,solo=$('sharing').value==='alone'
+ const result=Ferry.decide(c.events,data.patterns,omit,solo)
+ const y=i=>72+i*48,x=i=>151+i*83
+ $('title').textContent=c.id+' / '+name(result)
+ const muted='#b9dad2'
+ let svg='<svg viewBox="0 0 860 310" aria-label="Six observations across four review teams, followed by a sealed incident outcome" role="img">'
+ Ferry.titles.forEach((v,i)=>svg+='<text x="0" y="'+(y(i)+5)+'" font-size="15" fill="'+muted+'">'+v+'</text><path d="M170 '+y(i)+'H717" stroke="#48736f" stroke-dasharray="3 5"/>')
+ for(const e of c.events){
+   const xx=x(e.step),yy=y(e.channel),removed=omit===e.key
+   const color=removed?'#6c8884':e.level===3?'#ff9a70':e.level?'#d0f080':'#71968f'
+   svg+='<text x="'+xx+'" y="34" fill="'+muted+'" text-anchor="middle" font-size="14">0'+e.step+'</text>'
+   svg+='<circle cx="'+xx+'" cy="'+yy+'" r="'+(e.level?13:5)+'" fill="'+color+'"/>'
+   if(e.level)svg+='<text x="'+xx+'" y="'+(yy+5)+'" text-anchor="middle" fill="#103335" font-size="16" font-weight="700">'+(removed?'×':e.level===3?'!':'+')+'</text>'
+   if(result.first?.step===e.step)svg+='<rect x="'+(xx-29)+'" y="45" width="58" height="196" fill="none" stroke="#f5edb3" stroke-width="1.5" rx="11"/><text x="'+xx+'" y="265" text-anchor="middle" font-size="14" fill="#f5edb3">Review</text>'
+ }
+ svg+='<path d="M728 35V250" stroke="#5c827d"/><text x="789" y="42" text-anchor="middle" fill="'+muted+'" font-size="13">07 / LABEL</text><text x="789" y="161" text-anchor="middle" fill="#fff" font-size="20">'+(c.incident?'Incident':'Benign')+'</text><text x="0" y="299" fill="'+muted+'" font-size="14">· Routine    + Concern    ! Urgent    × Removed</text></svg>'
+ $('chart').innerHTML=svg
+ const f=result.first,body=f?f.reason:'No observation justified a review.', label=c.incident?(f?'Flagged '+result.lead+' steps early':'Missed incident'):(f?'False alarm':'Benign case cleared')
+ $('verdict').innerHTML='<section class="card"><span class="tag">Outcome check</span><h3 class="'+(!!f===c.incident?'':'hot')+'">'+label+'</h3><p>'+esc(body)+'</p><br><small>Without sharing · '+name(c.isolated)+'<br>Recorded path · '+name(c.result)+'</small></section><section class="card"><span class="tag">Decision trail</span><ul>'+result.sequence.map(e=>'<li><b>'+e.step+' / '+esc(e.action)+' · '+esc(e.keys.join(' + '))+'</b>'+esc(e.reason)+'</li>').join('')+'</ul>'+(result.sequence.length?'':'<p>No active warnings in this case.</p>')+'</section>'
+}
+$('cases').onclick=e=>{const b=e.target.closest('button');if(b)pick(cases.find(c=>c.id===b.dataset.pick))}
+$('filter').onchange=()=>{nav();const b=$('cases').querySelector('button');if(b)pick(cases.find(c=>c.id===b.dataset.pick))}
+$('reset').onclick=()=>pick(selected)
+$('omit').onchange=$('sharing').onchange=draw
+scores();pick(selected)
+</script></body></html>

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MendKit · Parts counter</title><link rel="stylesheet" href="shop.css"></head>
+<body>
+<header><div class="shell nav"><strong><i>✳</i> MendKit</strong><b>REPLACEMENT PARTS</b><button id="report">Job data ↓</button></div></header>
+<main class="shell">
+<div class="top"><h1>Parts counter</h1><div><span class="badge" id="mode"></span></div></div>
+<div class="workspace"><section class="plate" id="plate"></section><section class="pick">
+<label for="job">ORDER</label><select id="job"></select>
+<div id="order" aria-live="polite"></div>
+<form id="test"><label>Measured mm<input name="mm" type="number" required min="1" max="999" step="0.1"></label><label>Units needed<input name="qty" type="number" min="1" max="999" required></label><button>Test fit →</button></form>
+</section></div>
+<section class="bench"><div class="heading"><h2>Context sent to the crew</h2><div class="tabs"><button id="all">12 jobs</button><button id="single">This job</button></div></div>
+<div id="chart"></div><details><summary>Show job ledger &amp; measurement notes</summary><div id="method"></div></details></section>
+<footer>Fictional workshop · Independent stock snapshots · No inventory writes</footer>
+</main>
+<script src="study.js"></script><script src="fixture.js"></script><script src="logic.js"></script><script src="front.js"></script></body></html>

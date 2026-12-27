@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Encore Window · ContextCon</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.52 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}h1,h2,h3,p,figure,ul,ol{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}button,select,input{cursor:pointer;font:inherit;color:inherit;max-width:100%}button{border:0;background:none}button,select{min-height:42px}button:hover{filter:brightness(.92)}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--hi);outline-offset:3px}a{color:inherit}button,summary,a,input,select{touch-action:manipulation}svg{display:block;max-width:100%}section,article,div,nav{min-width:0}summary{cursor:pointer}::selection{color:#091c1d;background:#dff985}small{font-size:13px}strong,b{font-weight:670}p{overflow-wrap:anywhere}.mono,code{font-family:ui-monospace,Consolas,monospace}header,footer,.bar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}.mode{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600}.mode:before{content:"";border-radius:50%;width:9px;height:9px;background:currentColor}.tag{font:700 12px/1.35 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.11em}.trace{border-top:1px solid var(--rule);padding:18px 0;font-size:14px}.trace summary{font-weight:650}.trace p{max-width:850px;padding:12px 0}.trace ol{padding:0 0 0 24px;max-height:290px;overflow:auto}.trace li{padding:9px;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}.trace li::marker{font-family:monospace}.trace code{font-size:13px}footer{padding:20px 0 30px;border-top:1px solid var(--rule);font-size:13px}#save{border:1px solid var(--rule);border-radius:6px;padding:6px 15px;font-weight:600}
+
+:root{--bg:#f9f4ea;--ink:#30152b;--hi:#94670e;--rule:#d8c4ba;--mut:#725267;--red:#b83242}main{width:min(1270px,91%);margin:auto}header{padding:20px 0;border-bottom:2px solid var(--ink)}.logo{font:italic 29px/1 Georgia,serif;display:flex;align-items:center;gap:12px;letter-spacing:-.9px}.logo svg{width:39px}.mode{color:#714059}.cover{padding:29px 0 28px;display:grid;grid-template-columns:1.65fr 1fr;align-items:end;gap:30px}.cover h1{font:normal clamp(50px,5.4vw,84px)/.99 Georgia,serif;letter-spacing:-.069em;margin-top:13px}.cover i{color:var(--red)}.cover p{font-size:17px;max-width:450px;color:#674860}.tabs{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid #75516d;gap:1px}.tabs button{display:flex;align-items:center;justify-content:center;gap:13px;padding:14px 10px;font-weight:660;border-right:1px solid #ceb9af}.tabs button:last-child{border:0}.tabs [aria-pressed=true]{background:var(--ink);color:var(--bg)}.tabs span{font:italic 21px Georgia,serif;opacity:.78}.bench{display:grid;grid-template-columns:minmax(290px, .88fr) 1.23fr 1.06fr;gap:26px;margin:24px 0 26px;align-items:stretch}.playbill{display:flex;flex-direction:column;justify-content:space-between;min-height:423px;border-radius:4px;color:#fff6e5;position:relative;overflow:hidden;padding:20px 22px}.playbill svg{position:absolute;inset:0;height:100%;width:100%;pointer-events:none}.playbill h2{font:italic 57px/.98 Georgia,serif;letter-spacing:-.049em;max-width:98%;margin:16px 0 0}.playbill .over,.playbill .stub{position:relative;z-index:2}.stub{border-top:1px solid #fff9;padding-top:12px;display:flex;align-items:center;justify-content:space-between}.stub b{font:normal 35px Georgia,serif}.study h2,.next h2{font:normal 33px/1 Georgia,serif;letter-spacing:-.04em;margin:7px 0 14px}.study{padding:11px 0 0}.study p,.next p{font-size:14px;color:var(--mut)}.experiment{padding:15px 0;border-top:1px solid var(--rule);margin-top:15px}.experiment section+section{margin-top:22px}.experiment p{font:normal 19px/1.33 Georgia,serif;margin:8px 0 12px;color:var(--ink)}.experiment .bar b{font-size:14px}.track{height:8px;background:#e7dacf;border-radius:8px}.track div{height:100%;background:#a44d61;border-radius:8px}.track .best{background:#236954}.control{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--rule);padding:12px 0;gap:8px;font-size:14px}.control select{border-radius:5px;padding:4px 7px;border:1px solid var(--rule);background:#fffaf4}.next{border-left:1px solid var(--rule);padding:11px 0 10px 24px}.letter{margin:16px 0;padding:17px;border-radius:6px;background:#fffcf7;border:1px solid var(--rule)}.letter p{font-size:17px;color:var(--ink)}.letter .tag{display:block;margin-bottom:10px;color:#87536a}.next .tag{color:var(--red)}.next small{display:block;color:#794258}.audit{padding:20px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 2fr;gap:25px}.audit p{font-size:14px;color:var(--mut);margin-top:6px}.audit ul{padding-left:20px;font-size:14px}.audit b{font-size:18px}footer,.trace{color:var(--mut)}.controls{display:flex;gap:10px;align-items:center}.controls input{accent-color:#64254f;width:18px;height:18px}.controls label{cursor:pointer;font-size:14px}.copy{background:var(--ink);padding:8px 14px;border-radius:5px;color:var(--bg);margin-top:14px;font-size:14px;font-weight:600}
+@media(max-width:1020px){.bench{grid-template-columns:.95fr 1.15fr}.next{grid-column:1/-1;border:0;padding:0}.letter p{font-size:19px}.cover{grid-template-columns:1.1fr 1fr}.tabs button{font-size:15px}}
+@media(max-width:680px){.bench,.cover,.audit{grid-template-columns:1fr;gap:17px}.playbill{min-height:360px}.playbill h2{font-size:51px}.tabs button{font-size:13px;padding:8px;display:grid;gap:4px}.cover h1{font-size:51px}.cover p{font-size:15px}.cover{padding:20px 0}.logo{font-size:26px}}
+</style>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 38V19a17 17 0 0 1 34 0v19" fill="#be3244"/><path d="M9 38V20a11 11 0 0 1 22 0v18" fill="#eca69d"/><path d="M15 38V20a5 5 0 0 1 10 0v18" fill="#30152b"/></svg>Encore Window</div><span class="mode" id="mode"></span></header>
+<section class="cover"><div><div class="tag">Parade Theatre &nbsp; / &nbsp; Campaign rehearsal</div><h1>One more <i>curtain call.</i></h1></div><p>Three audiences, two invitations each. Pick a show and see how first-wave feedback changes the next draft. All audiences and results are fictional.</p></section>
+<nav id="tabs" class="tabs" aria-label="Audience to review"></nav>
+<section class="bench"><article class="playbill" id="poster"></article><section class="study"><div class="tag">01 / First wave</div><h2>Test the opening line</h2><p id="cohort"></p><div class="experiment" id="test"></div><label class="control">Minimum lead<select id="min"><option value="2">2 clicks</option><option value="4">4 clicks</option><option value="6">6 clicks</option></select></label><div class="controls"><input id="learn" checked type="checkbox"><label for="learn">Use the first wave’s learning</label></div></section>
+<section class="next" id="next" aria-live="polite"></section></section>
+<section class="audit"><div><b>Audience boundaries</b><p>Only segment totals reach the planner. The writer receives show information and brand guidance. Nothing is sent to customers.</p></div><div><b>Behind the draft</b><ul id="why"></ul><p>Click margins are a planning heuristic for a tiny simulated sample. They do not establish statistical significance or predict sales.</p></div></section>
+<details class="trace"><summary id="traceLabel">Evidence log</summary><p id="traceNote"></p><ol id="events"></ol></details>
+<footer><span>ContextCon &nbsp; / &nbsp; Encore Window &nbsp; · &nbsp; Synthetic study</span><button id="save">Export study JSON ↓</button></footer>
+</main>
+<script src="./study.js"></script>
+<script src="./core.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const recorded=window.STUDY?.mode==='meko'&&!!window.STUDY.result
+const logs=Array.isArray(window.STUDY?.events)?window.STUDY.events:[]
+$('mode').textContent=recorded?'Meko · recorded replay':'Offline · illustrative replay'
+$('traceLabel').textContent=recorded?'Inspect '+logs.length+' recorded Meko operations':'How to read this illustrative replay'
+$('traceNote').textContent=(recorded?'This page replays a saved study. The log lists prior operations and their returned keys. Changes above recalculate locally.':'This page uses an in-memory example. No live Meko result is claimed. Run the study adapter with a dedicated Meko workspace to measure retrieval.')+' The source groups are separated in application logic. They are not independent access-control domains.'
+$('events').innerHTML=logs.map(e=>'<li><b>'+esc(e.agent)+'</b> · '+esc(e.op)+' · '+esc(e.scope)+' · '+esc(e.ms)+' ms<br><code>'+esc(e.query||'')+' → '+esc((e.keys||[]).join(', ')||'—')+'</code></li>').join('')
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({mode:recorded?'meko':'illustration',result:data,events:logs},null,2)],{type:'application/json'}));a.download='encore-window-study.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+const data=window.STUDY?.result||Encore.fixture()
+const colors=[['#aa273a','#ffd689','#ff9881'],['#201744','#ad95ff','#f7ddad'],['#215043','#fdd191','#e2a58f']]
+let current=0
+const poster=(s,i)=>{
+ const [base,a,b]=colors[i]
+ let shape=''
+ if(i===0) {
+   shape='<circle cx="262" cy="211" r="68" fill="'+a+'"/>'
+   for(let n=0;n<11;n++)shape+='<path d="M-20 '+(237+12*n)+' C65 '+(110+28*n)+',160 '+(355+7*n)+',368 '+(204+15*n)+'" stroke="'+(n%2?a:b)+'" stroke-width="5" fill="none"/>'
+ } else if(i===1){
+  for(let n=0;n<15;n++)shape+='<ellipse cx="174" cy="267" rx="99" ry="38" fill="none" stroke="'+(n%3?a:b)+'" stroke-width="2.8" transform="rotate('+(n*12)+' 174 267)"/>'
+  shape+='<circle cx="174" cy="267" r="29" fill="'+b+'"/>'
+ } else {
+  shape='<circle cx="97" cy="279" r="80" fill="'+a+'"/><path d="M187 359V210Q262 118 337 210V359Z" fill="'+b+'"/><path d="M192 196l-54 82h108Z" fill="'+base+'"/><circle cx="276" cy="232" r="10" fill="'+base+'"/><circle cx="124" cy="260" r="9" fill="'+base+'"/>'
+ }
+ $('poster').style.background=base
+ $('poster').innerHTML='<svg viewBox="0 0 340 455" preserveAspectRatio="none" aria-hidden="true">'+shape+'</svg><div class="over"><span class="tag">PARADE &nbsp; / &nbsp; '+s.genre+'</span><h2>'+s.title+'</h2></div><div class="stub"><div><span class="tag">Studio Two</span><br>'+s.time+'</div><b>$'+s.price+'</b></div>'
+}
+Encore.shows.forEach((s,i)=>{$('tabs').innerHTML+='<button data-i="'+i+'"><span>'+('0'+(i+1))+'</span>'+s.label+'</button>'})
+function draw(){
+ const s=Encore.shows[current],saved=data.segments[current],learn=$('learn').checked
+ const r=Encore.plan(s,saved.known,learn&&saved.retrieved,+$('min').value),p=r.profile
+ Array.from($('tabs').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===current))
+ poster(s,current)
+ $('cohort').textContent=p.eligible+' opted in via '+p.channel.toLowerCase()+' · '+(p.count-p.eligible)+' excluded. '+p.clicks+' had clicked previously.'
+ $('test').innerHTML=r.first.length?r.first.map((e,i)=>'<section><div class="bar"><b>Version '+e.arm+'</b><span class="mono">'+e.clicks+' / '+e.n+' clicks</span></div><p>'+esc(s.variant[i])+'</p><div class="track"><div class="'+(r.winner===e.arm?'best':'')+'" style="width:'+e.clicks*100/e.n+'%"></div></div><details><summary><small>Full invitation</small></summary><small>'+esc(e.asset)+'</small></details></section>').join(''):'No verified campaign brief. Drafts withheld.'
+ $('next').innerHTML='<div class="tag">02 / Next wave</div><h2>'+(r.winner==='Hold'?'Review both lines':'Lead with version '+r.winner)+'</h2><p>'+esc(!learn?'Learning switched off. Keep both drafts.':r.reason)+'</p>'+r.next.map(a=>'<article class="letter"><span class="tag">'+p.channel+' · '+esc(p.goal)+'</span><p>'+esc(a)+'</p></article>').join('')+'<small>Proposed audience · '+p.eligible+' opted-in profiles</small>'+(r.next.length?'<button class="copy" id="draft">Download drafts ↓</button>':'')
+ $('why').innerHTML='<li>Planner + writer · '+(r.known?'retrieved permission summary and approved show kit':'incomplete brief')+'</li><li>Analytics · '+(saved.retrieved?'first-wave click counts retrieved':'feedback unavailable')+'</li><li>Editor · '+(learn?r.reason:'feedback omitted from local comparison')+'</li>'
+ if($('draft'))$('draft').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s.title+' / '+p.channel+' / Drafts only\n\n'+r.next.join('\n\n')],{type:'text/plain'}));a.download='encore-'+s.id+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+}
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){current=+b.dataset.i;draw()}}
+$('learn').onchange=$('min').onchange=draw
+draw()
+</script></body></html>
