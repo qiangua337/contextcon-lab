@@ -18,7 +18,7 @@ async function run(m){
      let scope=null
      if(kind==='shared'){
        const query='bin_'+job.model+' '+job.model+' '+job.mm+' mm replacement'
-       const hits=await m.search('fit',query,2)
+       const hits=await m.search('fit',query,4)
        scope=rank(job,hits)
        pair.retrieved=hits.map(h=>h.key)
        pair.selected=scope.map(key)

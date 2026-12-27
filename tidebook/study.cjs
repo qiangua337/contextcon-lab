@@ -1,0 +1,23 @@
+'use strict'
+const {sessions,plan}=require('./engine.js')
+const facts=[{"floor":650,"price":750,"lag":0,"deposit":0},{"lag":11},{"deposit":500}]
+const roles=["owner","receivables","sales"]
+async function run(m){
+ const history=[]
+ for(let i=0;i<3;i++){
+  const first=m.events.length
+  await m.save(roles[i],'revision-'+i,JSON.stringify({revision:i,event:sessions[i].name,values:facts[i]}))
+  const hits=await m.search('planner-'+i,'Invoice lag, wholesale deposit, price and reserve floor in previous revisions',6)
+  const recalled=hits.filter(x=>x.key.startsWith('revision-')).map(h=>JSON.parse(h.text)).sort((a,b)=>a.revision-b.revision)
+  if(recalled.length!==i+1||recalled.some((r,j)=>r.revision!==j))throw Error('Missing session history. Plan withheld.')
+  const inputs=Object.assign({},...recalled.map(r=>r.values)),p=plan(inputs)
+  const out={first:p.first,closing:p.closing,low:p.low,breach:p.breach}
+  await m.record('planner-'+i,'Recalculate after '+sessions[i].name,JSON.stringify(out))
+  await m.save('planner-'+i,'plan-'+i,JSON.stringify(out))
+  const audit=await m.search('review-'+i,'plan-'+i+' recalculate '+sessions[i].name,8)
+  const confirmed=audit.some(a=>a.key==='plan-'+i&&a.text===JSON.stringify(out))
+  history.push({session:i+1,inputs,source:recalled.map(x=>x.event),out,confirmed,first,last:m.events.length-1})
+ }
+ return {history,checks:history.filter(h=>h.confirmed).length}
+}
+module.exports={run}

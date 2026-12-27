@@ -17,7 +17,7 @@ async function run(m){
     let scope=null
     if(branch==='shared'){
      const query='copy_'+job.market+' '+job.market+' market '+cards.find(c=>c.market===job.market).locale+' version limits'
-     const hits=await m.search('producer',query,2)
+     const hits=await m.search('producer',query,4)
      scope=lookup(job,hits)
      pair.retrieved=hits.map(h=>h.key)
      pair.selected=scope.map(key)

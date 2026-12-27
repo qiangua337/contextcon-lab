@@ -10,12 +10,23 @@ async function connect(slug){
  const datapack_id=process.env.MEKO_DATAPACK_ID || (list.length===1 ? list[0].datapack_id : undefined)
  if(!datapack_id)throw Error('Use an isolated datapack and set MEKO_DATAPACK_ID')
  const events=[],spaces=new Map(),sessions=new Map(),run=randomUUID()
+ const packs=new Map([['main',datapack_id]])
  const thread=async(s,agent)=>{
+   if(!packs.has(s)){
+     if(!['relayrounds','recordgate'].includes(slug))packs.set(s,datapack_id)
+     else{
+      if(process.env.MEKO_MCP_URL!=='http://127.0.0.1:7777/mcp')throw Error('Run sensitive-domain simulations only on an isolated local Meko instance')
+      const space=await client.call('datapack_create',{name:slug+'-'+s+'-'+run.slice(0,8),conversation_id:randomUUID()})
+      const target=space.datapack_id||space.id||space.datapack?.datapack_id
+      if(!target||[...packs.values()].includes(target))throw Error('Distinct role datapack missing. Response keys '+Object.keys(space))
+      packs.set(s,target)
+     }
+   }
    const agent_id=[slug,s,agent].join('-')
    if(!sessions.has(agent_id)){
-     const c=await client.call('conversation_create',{datapack_id,agent_id,session_id:run+'-'+agent_id,title:slug+' / '+s+' / '+agent})
+     const c=await client.call('conversation_create',{datapack_id:packs.get(s),agent_id,session_id:run+'-'+agent_id,title:slug+' / '+s+' / '+agent})
      if(!c.id&&!c.conversation_id)throw Error('No MCP session')
-     sessions.set(agent_id,{datapack_id,agent_id,conversation_id:c.id||c.conversation_id})
+     sessions.set(agent_id,{datapack_id:packs.get(s),agent_id,conversation_id:c.id||c.conversation_id})
    }
    return sessions.get(agent_id)
  }
@@ -26,7 +37,7 @@ async function connect(slug){
    const start=performance.now()
    const actor=await thread(s,agent)
    const {value,...details}=await fn(actor)
-   events.push({op,agent,scope:s,conversationId:actor.conversation_id,ms:round(performance.now()-start),...details})
+   events.push({op,agent,scope:s,datapack:actor.datapack_id,conversationId:actor.conversation_id,ms:round(performance.now()-start),...details})
    return value
   }
   const record=async(agent,input,output)=>call('record',agent,async actor=>{
